@@ -1,6 +1,6 @@
 {
-    "version":  "1.50.0",
-    "zip":  "desktop/VsgDesktop-1.50.0.zip",
-    "notes":  "Plausibilitaetspruefung der Ringmaske wie App 2.48: Scheibensuche prueft die Ringlinien, zu ovale Maske wird als Kreis neu ausgerichtet, Hinweis und Rueckfrage beim Speichern",
-    "date":  "2026-11-14"
+    "version":  "1.51.0",
+    "zip":  "desktop/VsgDesktop-1.51.0.zip",
+    "notes":  "Neu: Benutzer - Handys: Handys der Handy-App freigeben oder sperren, mit Anmeldeprotokoll.",
+    "date":  "2026-11-15"
 }

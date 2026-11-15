@@ -1,7 +1,7 @@
 {
-    "versionCode":  50,
-    "versionName":  "2.48",
-    "apk":  "app/Scheibenauswertung-2.48.apk",
-    "notes":  "Plausibilitaetspruefung der Ringmaske: am Stand wird nicht mehr der schwarze Hintergrund um die Tafel als Scheibe gefunden; zu ovale Ringmaske wird beim Ausrichten als Kreis neu angesetzt",
-    "date":  "2026-11-14"
+    "versionCode":  51,
+    "versionName":  "2.49",
+    "apk":  "app/Scheibenauswertung-2.49.apk",
+    "notes":  "Neu: Handy-Variante VSG Handy (Hochformat, ohne WBK hochladen, Anmeldung mit Benutzer aus VSG Desktop, Handy-Freigabe ueber Geraetecode). Tablet unveraendert.",
+    "date":  "2026-11-15"
 }
