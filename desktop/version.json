@@ -1,6 +1,6 @@
 {
-    "version":  "1.51.0",
-    "zip":  "desktop/VsgDesktop-1.51.0.zip",
-    "notes":  "Neu: Benutzer - Handys: Handys der Handy-App freigeben oder sperren, mit Anmeldeprotokoll.",
-    "date":  "2026-11-15"
+    "version":  "1.52.0",
+    "zip":  "desktop/VsgDesktop-1.52.0.zip",
+    "notes":  "Benutzer - Handys - Handy einrichten: QR-Code mit dem Datenbank-Zugang fuer die Handy-App.",
+    "date":  "2026-11-16"
 }
