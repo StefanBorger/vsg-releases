@@ -1,6 +1,6 @@
 {
-    "version":  "1.52.0",
-    "zip":  "desktop/VsgDesktop-1.52.0.zip",
-    "notes":  "Benutzer - Handys - Handy einrichten: QR-Code mit dem Datenbank-Zugang fuer die Handy-App.",
-    "date":  "2026-11-16"
+    "version":  "1.53.0",
+    "zip":  "desktop/VsgDesktop-1.53.0.zip",
+    "notes":  "Schuetze aus der Runde entfernen (Menue Scheibe loeschen), jede geloeschte Scheibe und Runde im Aenderungsverlauf",
+    "date":  "2026-11-26"
 }
