@@ -1,7 +1,7 @@
 {
-    "versionCode":  53,
-    "versionName":  "2.51",
-    "apk":  "app/Scheibenauswertung-2.51.apk",
-    "notes":  "Schuetzen aus der laufenden Runde entfernen: X neben dem Schuetzen in der Schuetzenliste, mit Rueckfrage",
+    "versionCode":  54,
+    "versionName":  "2.52",
+    "apk":  "app/Scheibenauswertung-2.52.apk",
+    "notes":  "Lochsuche verbessert: Scheibe auch bei schwarzem Hintergrund, Vorher-Foto mit normaler Suche zusammengefuehrt",
     "date":  "2026-11-26"
 }

@@ -1,6 +1,6 @@
 {
-    "version":  "1.53.0",
-    "zip":  "desktop/VsgDesktop-1.53.0.zip",
-    "notes":  "Schuetze aus der Runde entfernen (Menue Scheibe loeschen), jede geloeschte Scheibe und Runde im Aenderungsverlauf",
+    "version":  "1.54.0",
+    "zip":  "desktop/VsgDesktop-1.54.0.zip",
+    "notes":  "Lochsuche wie App 2.52: Scheibe auch bei schwarzem Hintergrund, Vorher-Foto mit normaler Suche zusammengefuehrt",
     "date":  "2026-11-26"
 }
