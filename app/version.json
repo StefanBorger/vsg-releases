@@ -1,7 +1,7 @@
 {
-    "versionCode":  55,
-    "versionName":  "2.53",
-    "apk":  "app/Scheibenauswertung-2.53.apk",
-    "notes":  "Tablet: Datenbank-Zugang verschluesselt und per QR-Code aus VSG Desktop einrichten (vsg-user). Schuss je Disziplin als Obergrenze, Fehlschuesse erlaubt.",
+    "versionCode":  56,
+    "versionName":  "2.54",
+    "apk":  "app/Scheibenauswertung-2.54.apk",
+    "notes":  "Perkussion in der Startliste der Disziplinen mit 20 Schuss.",
     "date":  "2026-12-01"
 }
