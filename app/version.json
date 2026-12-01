@@ -1,7 +1,7 @@
 {
-    "versionCode":  54,
-    "versionName":  "2.52",
-    "apk":  "app/Scheibenauswertung-2.52.apk",
-    "notes":  "Lochsuche verbessert: Scheibe auch bei schwarzem Hintergrund, Vorher-Foto mit normaler Suche zusammengefuehrt",
-    "date":  "2026-11-26"
+    "versionCode":  55,
+    "versionName":  "2.53",
+    "apk":  "app/Scheibenauswertung-2.53.apk",
+    "notes":  "Tablet: Datenbank-Zugang verschluesselt und per QR-Code aus VSG Desktop einrichten (vsg-user). Schuss je Disziplin als Obergrenze, Fehlschuesse erlaubt.",
+    "date":  "2026-12-01"
 }
