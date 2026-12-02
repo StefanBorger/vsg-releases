@@ -28,7 +28,13 @@ die() { printf '\nFEHLER: %s\n' "$*" >&2; exit 1; }
 
 say "1/5 Pakete installieren"
 apt-get update -qq
-pick() { for p in "$@"; do if apt-cache show "$p" >/dev/null 2>&1; then echo "$p"; return; fi; done; }
+# erstes Paket mit Installationskandidat (Debian 13: libqt6core6t64, aber libqt6network6 / libqt6sql6)
+pick() {
+    for p in "$@"; do
+        c=$(LC_ALL=C apt-cache policy "$p" 2>/dev/null | sed -n 's/^ *Candidate: *//p' | head -1)
+        if [ -n "$c" ] && [ "$c" != "(none)" ]; then echo "$p"; return; fi
+    done
+}
 PKGS="curl ca-certificates postgresql-client libqt6sql6-psql"
 for alt in "libqt6core6t64 libqt6core6" "libqt6network6t64 libqt6network6" "libqt6sql6t64 libqt6sql6"; do
     p=$(pick $alt); [ -n "$p" ] || die "Paket nicht gefunden: $alt"; PKGS="$PKGS $p"
