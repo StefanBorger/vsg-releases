@@ -1,6 +1,6 @@
 {
-    "version":  "1.55.1",
-    "zip":  "desktop/VsgDesktop-1.55.1.zip",
-    "notes":  "Perkussion (BSSB 7.40/7.50) mit 20 Schuss vorbelegt, eine 13 aus 1.55.0 wird einmal korrigiert.",
-    "date":  "2026-12-01"
+    "version":  "1.56.0",
+    "zip":  "desktop/VsgDesktop-1.56.0.zip",
+    "notes":  "Benutzer → Geräte (VSG-Server): Tablet/Handy per QR-Code beim VSG-Server einrichten, sperren, entsperren",
+    "date":  "2026-12-02"
 }
