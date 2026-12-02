@@ -1,7 +1,7 @@
 {
-    "versionCode":  57,
-    "versionName":  "2.55",
-    "apk":  "handy/Scheibenauswertung-Handy-2.55.apk",
-    "notes":  "Verbindung über den VSG-Server ohne Tailscale (⚙ → Verbindung, QR-Code aus VSG Desktop → Benutzer → Geräte); Handy-Anmeldung über den Server",
+    "versionCode":  58,
+    "versionName":  "2.56",
+    "apk":  "handy/Scheibenauswertung-Handy-2.56.apk",
+    "notes":  "2.56: Warnung, wenn unter „VSG-Server einrichten“ der QR-Code für den direkten Zugang gescannt wird",
     "date":  "2026-12-02"
 }
