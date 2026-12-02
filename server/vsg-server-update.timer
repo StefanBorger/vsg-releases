@@ -1,0 +1,10 @@
+[Unit]
+Description=VSG-Server jede Nacht auf Updates pruefen
+
+[Timer]
+OnCalendar=*-*-* 03:30:00
+RandomizedDelaySec=20min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,8 @@
+[Unit]
+Description=VSG-Server aus vsg-releases aktualisieren
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/vsg-server/update.sh
