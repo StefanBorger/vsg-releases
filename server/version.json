@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "datei": "vsg-server-0.1.0-linux-x86_64",
-  "sha256": "a608a1f267ffac0a90818a6309a1d0f2c0af0f5d078df9526468d53bbca437f1",
-  "neuerungen": "Erste Version (Schritt 1): Schnittstelle fuer Tablet und Handy im Heimnetz."
+  "version": "0.1.1",
+  "datei": "vsg-server-0.1.1-linux-x86_64",
+  "sha256": "b27f7c791b1711eb0f72be984a3fb1aecf7889ce383b09f6175705611cd71c53",
+  "neuerungen": "Schritt 3: Abgleich fuer das Handy (vorhanden, aber nicht sichtbar), Meldungen mit Umlauten. Passt zu App 2.55 und VSG Desktop 1.56."
 }
