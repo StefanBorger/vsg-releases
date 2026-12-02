@@ -1,6 +1,6 @@
 {
-    "version":  "1.56.0",
-    "zip":  "desktop/VsgDesktop-1.56.0.zip",
-    "notes":  "Benutzer → Geräte (VSG-Server): Tablet/Handy per QR-Code beim VSG-Server einrichten, sperren, entsperren",
+    "version":  "1.57.0",
+    "zip":  "desktop/VsgDesktop-1.57.0.zip",
+    "notes":  "1.57: VSG Desktop unterwegs über den VSG-Server (Datei → Verbinden), PC einrichten unter Benutzer → Geräte; Tablet/Handy direkt einrichten umbenannt",
     "date":  "2026-12-02"
 }
