@@ -1,6 +1,6 @@
 {
-    "version":  "1.57.0",
-    "zip":  "desktop/VsgDesktop-1.57.0.zip",
-    "notes":  "1.57: VSG Desktop unterwegs über den VSG-Server (Datei → Verbinden), PC einrichten unter Benutzer → Geräte; Tablet/Handy direkt einrichten umbenannt",
+    "version":  "1.58.0",
+    "zip":  "desktop/VsgDesktop-1.58.0.zip",
+    "notes":  "Schneller über den VSG-Server: Verbindung bleibt offen, Fotos werden gemerkt und für die Nachbarscheiben vorausgeladen",
     "date":  "2026-12-02"
 }
