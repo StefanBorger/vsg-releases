@@ -1,7 +1,7 @@
 {
-    "versionCode":  56,
-    "versionName":  "2.54",
-    "apk":  "handy/Scheibenauswertung-Handy-2.54.apk",
-    "notes":  "Perkussion in der Startliste der Disziplinen mit 20 Schuss.",
-    "date":  "2026-12-01"
+    "versionCode":  57,
+    "versionName":  "2.55",
+    "apk":  "handy/Scheibenauswertung-Handy-2.55.apk",
+    "notes":  "Verbindung über den VSG-Server ohne Tailscale (⚙ → Verbindung, QR-Code aus VSG Desktop → Benutzer → Geräte); Handy-Anmeldung über den Server",
+    "date":  "2026-12-02"
 }
