@@ -1,6 +1,6 @@
 {
-  "version": "0.1.1",
-  "datei": "vsg-server-0.1.1-linux-x86_64",
-  "sha256": "b27f7c791b1711eb0f72be984a3fb1aecf7889ce383b09f6175705611cd71c53",
-  "neuerungen": "Schritt 3: Abgleich fuer das Handy (vorhanden, aber nicht sichtbar), Meldungen mit Umlauten. Passt zu App 2.55 und VSG Desktop 1.56."
+  "version": "0.2.0",
+  "datei": "vsg-server-0.2.0-linux-x86_64",
+  "sha256": "d659cc3a75eb247dd319980934c7428eb90610db333ca05c2a2f1a1fdc893bf0",
+  "neuerungen": "Schritt 4: VSG Desktop ueber den Server (POST /v1/desktop/..., Rechte je Benutzer), GET /v1/geraet. Passt zu VSG Desktop 1.57 und App ab 2.55."
 }

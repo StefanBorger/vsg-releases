@@ -8,7 +8,9 @@
 --   - erbt alle Rechte von vsg-user (lesen, Ergebnisse einfuegen, Verein eintragen) -> Tablet/Handy-Funktionen
 --   - darf zusaetzlich die drei api_-Tabellen schreiben (Geraete, Einmal-Codes, Sitzungen)
 --   - darf KEINE Tabellen anlegen oder aendern (das bleibt bei vsg-admin / VSG Desktop zu Hause).
--- Rechte fuer VSG Desktop von unterwegs (freigeben, bearbeiten, loeschen ...) kommen mit Schritt 4 dazu.
+--   - ab Server 0.2.0 / VSG Desktop 1.57: darf alle Daten lesen, anlegen, aendern und loeschen, damit VSG Desktop
+--     ueber den Server arbeiten kann. Wer was darf, prueft der Server je Benutzer (server/src/api_desktop.cpp).
+--     VSG Desktop vergibt diese Rechte auch selbst bei jeder Anmeldung mit vsg-admin (src/database_grants.cpp).
 
 \set ON_ERROR_STOP on
 
@@ -65,3 +67,6 @@ GRANT SELECT, INSERT, UPDATE, DELETE ON api_sitzung TO "vsg-server";
 GRANT USAGE, SELECT ON SEQUENCE api_geraet_id_seq, api_einrichtung_id_seq TO "vsg-server";
 -- vsg-user (Tablet direkt) darf die Schluessel-Tabellen NICHT lesen
 REVOKE ALL ON api_geraet, api_einrichtung, api_sitzung FROM "vsg-user";
+-- VSG Desktop ueber den Server (ab 0.2.0): Daten ja, Tabellen anlegen/aendern nein
+GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA public TO "vsg-server";
+GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA public TO "vsg-server";
