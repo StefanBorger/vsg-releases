@@ -81,6 +81,11 @@ say "4/5 Einstellungen schreiben"
 mkdir -p "$CONF_DIR"
 IP=$(hostname -I | awk '{print $1}')
 OLD_URL=$( [ -f "$CONF" ] && sed -n 's/^oeffentliche_adresse=//p' "$CONF" || true )
+# Mit Tailscale Funnel (https) reicht 127.0.0.1: dann ist der Dienst im Heimnetz nicht ohne HTTPS erreichbar (ab 0.2.1)
+case "$OLD_URL" in
+    https://*) ADDR=127.0.0.1 ;;
+    *) ADDR=$( [ -f "$CONF" ] && sed -n 's/^adresse=//p' "$CONF" || true ); ADDR=${ADDR:-0.0.0.0} ;;
+esac
 umask 027
 cat > "$CONF" <<CONF
 # VSG-Server - nur root und der Dienst duerfen diese Datei lesen (enthaelt das Datenbank-Passwort)
@@ -93,7 +98,8 @@ passwort=$PW
 ssl=prefer
 
 [server]
-adresse=0.0.0.0
+# 0.0.0.0 = auch im Heimnetz erreichbar (vor Tailscale Funnel), 127.0.0.1 = nur ueber Funnel
+adresse=$ADDR
 port=$PORT
 # Adresse fuer die Geraete; nach dem Einschalten von Tailscale Funnel die https-Adresse eintragen
 oeffentliche_adresse=${OLD_URL:-http://$IP:$PORT}
