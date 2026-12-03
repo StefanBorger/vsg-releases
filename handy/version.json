@@ -1,7 +1,7 @@
 {
-    "versionCode":  58,
-    "versionName":  "2.56",
-    "apk":  "handy/Scheibenauswertung-Handy-2.56.apk",
-    "notes":  "2.56: Warnung, wenn unter „VSG-Server einrichten“ der QR-Code für den direkten Zugang gescannt wird",
-    "date":  "2026-12-02"
+    "versionCode":  59,
+    "versionName":  "2.57",
+    "apk":  "handy/Scheibenauswertung-Handy-2.57.apk",
+    "notes":  "Vorher-Foto nachgebessert: keine Fehlalarme mehr an der Papierkante",
+    "date":  "2026-12-03"
 }
