@@ -1,6 +1,6 @@
 {
-  "version": "0.5.0",
-  "datei": "vsg-server-0.5.0-linux-x86_64",
-  "sha256": "acfb6d6893a63fd3131f0b9437561dfcbd55479b1c1877c4150700ff20d640a2",
-  "neuerungen": "Geraet einrichten: Gueltigkeit des Einrichtungs-Codes waehlbar (1 Stunde, 24 Stunden, 7 Tage), wartende Geraete in der Liste, neuer Code, zurueckziehen. Passt zu VSG Desktop 1.66."
+  "version": "0.6.0",
+  "datei": "vsg-server-0.6.0-linux-x86_64",
+  "sha256": "37c0f638b94ea5393a1f8d1d31bca747ff8a147539827d400d58e05a5ffc4170",
+  "neuerungen": "Tablet meldet sich wie VSG Handy mit Benutzer und Passwort an (Startpasswort, 30 Tage Sitzung). Tablets ohne Anmeldung (App 2.60 und aelter) bekommen den Hinweis, die App zu aktualisieren. Passt zu VSG Desktop 1.68 und App 2.61."
 }
