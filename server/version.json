@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "datei": "vsg-server-0.4.0-linux-x86_64",
-  "sha256": "3a74981d5db6fc9dc1dffbc893220d21d5f56eb33b93f4a46b58ea4458158cf8",
-  "neuerungen": "Startpasswort: erste Anmeldung ueber den Server, danach eigenes Passwort Pflicht (POST /v1/passwort). vsg-admin kann die Datenbank (Tabellen, Rechte) ueber den Server aktualisieren (POST /v1/desktop/updateSchema). Passt zu VSG Desktop 1.63 und App 2.60."
+  "version": "0.5.0",
+  "datei": "vsg-server-0.5.0-linux-x86_64",
+  "sha256": "acfb6d6893a63fd3131f0b9437561dfcbd55479b1c1877c4150700ff20d640a2",
+  "neuerungen": "Geraet einrichten: Gueltigkeit des Einrichtungs-Codes waehlbar (1 Stunde, 24 Stunden, 7 Tage), wartende Geraete in der Liste, neuer Code, zurueckziehen. Passt zu VSG Desktop 1.66."
 }
