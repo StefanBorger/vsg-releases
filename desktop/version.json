@@ -1,6 +1,6 @@
 {
-    "version":  "1.64.0",
-    "zip":  "desktop/VsgDesktop-1.64.0.zip",
-    "notes":  "1.64: Kopieren-Knöpfe beim Einrichtungs-Code und beim Startpasswort.",
+    "version":  "1.65.0",
+    "zip":  "desktop/VsgDesktop-1.65.0.zip",
+    "notes":  "1.65: Passt auf kleine Bildschirme: Knopfzeilen brechen um, Fenster nie größer als der Monitor, sonst Bildlaufleisten.",
     "date":  "2026-12-04"
 }
