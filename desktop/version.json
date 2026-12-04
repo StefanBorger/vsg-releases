@@ -1,6 +1,6 @@
 {
-    "version":  "1.62.0",
-    "zip":  "desktop/VsgDesktop-1.62.0.zip",
-    "notes":  "1.62: Geräte einrichten auch über den VSG-Server (ohne DB-Passwort); Benutzer → Geräte für alle (normale Benutzer sehen ihre eigenen Geräte); Handys und Tablet/Handy direkt einrichten nur noch für vsg-admin. Braucht VSG-Server 0.3.1.",
+    "version":  "1.63.0",
+    "zip":  "desktop/VsgDesktop-1.63.0.zip",
+    "notes":  "1.63: Startpasswort (neue Benutzer und Passwort vergessen, erste Anmeldung auch über den VSG-Server); vsg-admin kann die Datenbank über den VSG-Server aktualisieren (Datei → Datenbank aktualisieren). Braucht VSG-Server 0.4.0.",
     "date":  "2026-12-04"
 }
