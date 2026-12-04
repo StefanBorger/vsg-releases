@@ -1,6 +1,6 @@
 {
-  "version": "0.3.1",
-  "datei": "vsg-server-0.3.1-linux-x86_64",
-  "sha256": "824bb6dca20bbc9c88fdd8c753d6ab7d3c5c001ca8aa5a4141acdd5eed0a2db5",
-  "neuerungen": "Normale Benutzer sehen in VSG Desktop (ab 1.62) unter Benutzer -> Geraete ihre eigenen Geraete mit Anmeldeprotokoll (nur lesen). Passt zu VSG Desktop 1.62 und App 2.59."
+  "version": "0.4.0",
+  "datei": "vsg-server-0.4.0-linux-x86_64",
+  "sha256": "3a74981d5db6fc9dc1dffbc893220d21d5f56eb33b93f4a46b58ea4458158cf8",
+  "neuerungen": "Startpasswort: erste Anmeldung ueber den Server, danach eigenes Passwort Pflicht (POST /v1/passwort). vsg-admin kann die Datenbank (Tabellen, Rechte) ueber den Server aktualisieren (POST /v1/desktop/updateSchema). Passt zu VSG Desktop 1.63 und App 2.60."
 }
