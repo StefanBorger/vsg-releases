@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0",
-  "datei": "vsg-server-0.2.0-linux-x86_64",
-  "sha256": "d659cc3a75eb247dd319980934c7428eb90610db333ca05c2a2f1a1fdc893bf0",
-  "neuerungen": "Schritt 4: VSG Desktop ueber den Server (POST /v1/desktop/..., Rechte je Benutzer), GET /v1/geraet. Passt zu VSG Desktop 1.57 und App ab 2.55."
+  "version": "0.3.0",
+  "datei": "vsg-server-0.3.0-linux-x86_64",
+  "sha256": "c0c5e5246e9c43a653a5f6eb5141532068a7705f73c5ae59b1cb39843515a902",
+  "neuerungen": "Am PC geloeschte Runden: App ab 2.59 kann sie erneut uebertragen (POST /v1/runden mit erneut_von); der Server traegt 'Runde erneut uebertragen' in den Aenderungsverlauf ein. Passt zu VSG Desktop 1.60 und App 2.59."
 }
