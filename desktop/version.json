@@ -1,6 +1,6 @@
 {
-    "version":  "1.63.0",
-    "zip":  "desktop/VsgDesktop-1.63.0.zip",
-    "notes":  "1.63: Startpasswort (neue Benutzer und Passwort vergessen, erste Anmeldung auch über den VSG-Server); vsg-admin kann die Datenbank über den VSG-Server aktualisieren (Datei → Datenbank aktualisieren). Braucht VSG-Server 0.4.0.",
+    "version":  "1.64.0",
+    "zip":  "desktop/VsgDesktop-1.64.0.zip",
+    "notes":  "1.64: Kopieren-Knöpfe beim Einrichtungs-Code und beim Startpasswort.",
     "date":  "2026-12-04"
 }
