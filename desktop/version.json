@@ -1,6 +1,6 @@
 {
-    "version":  "1.65.0",
-    "zip":  "desktop/VsgDesktop-1.65.0.zip",
-    "notes":  "1.65: Passt auf kleine Bildschirme: Knopfzeilen brechen um, Fenster nie größer als der Monitor, sonst Bildlaufleisten.",
+    "version":  "1.66.0",
+    "zip":  "desktop/VsgDesktop-1.66.0.zip",
+    "notes":  "1.66: Gerät einrichten: Eintrag sofort als \u0027wartet auf Einrichtung\u0027, Gültigkeit 1 Std/24 Std/7 Tage, Neuer Code, Zurückziehen (braucht VSG-Server 0.5.0).",
     "date":  "2026-12-04"
 }
