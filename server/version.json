@@ -1,6 +1,6 @@
 {
-  "version": "0.3.0",
-  "datei": "vsg-server-0.3.0-linux-x86_64",
-  "sha256": "c0c5e5246e9c43a653a5f6eb5141532068a7705f73c5ae59b1cb39843515a902",
-  "neuerungen": "Am PC geloeschte Runden: App ab 2.59 kann sie erneut uebertragen (POST /v1/runden mit erneut_von); der Server traegt 'Runde erneut uebertragen' in den Aenderungsverlauf ein. Passt zu VSG Desktop 1.60 und App 2.59."
+  "version": "0.3.1",
+  "datei": "vsg-server-0.3.1-linux-x86_64",
+  "sha256": "824bb6dca20bbc9c88fdd8c753d6ab7d3c5c001ca8aa5a4141acdd5eed0a2db5",
+  "neuerungen": "Normale Benutzer sehen in VSG Desktop (ab 1.62) unter Benutzer -> Geraete ihre eigenen Geraete mit Anmeldeprotokoll (nur lesen). Passt zu VSG Desktop 1.62 und App 2.59."
 }
