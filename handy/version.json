@@ -1,7 +1,7 @@
 {
-    "versionCode":  60,
-    "versionName":  "2.58",
-    "apk":  "handy/Scheibenauswertung-Handy-2.58.apk",
-    "notes":  "Vorher-Foto und Scheibenfoto in der laufenden Runde aufnehmen, neu aufnehmen und loeschen",
-    "date":  "2026-12-03"
+    "versionCode":  61,
+    "versionName":  "2.59",
+    "apk":  "handy/Scheibenauswertung-Handy-2.59.apk",
+    "notes":  "2.59: Am PC gelöschte Runden im Verlauf erneut übertragen (Rückfrage, über den VSG-Server, Eintrag im Änderungsverlauf). Freigegebene Runden verschwinden aus dem Verlauf.",
+    "date":  "2026-12-04"
 }

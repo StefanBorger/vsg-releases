@@ -1,6 +1,6 @@
 {
-    "version":  "1.59.0",
-    "zip":  "desktop/VsgDesktop-1.59.0.zip",
-    "notes":  "Vorher-Foto nachgebessert: keine Fehlalarme mehr an der Papierkante (wie App 2.57)",
-    "date":  "2026-12-03"
+    "version":  "1.60.0",
+    "zip":  "desktop/VsgDesktop-1.60.0.zip",
+    "notes":  "1.60: Hinweis beim Runde löschen, dass Tablet/Handy sie erneut übertragen können; Änderungsverlauf zeigt \u0027Runde erneut übertragen\u0027.",
+    "date":  "2026-12-04"
 }
