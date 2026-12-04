@@ -1,6 +1,6 @@
 {
-    "version":  "1.67.0",
-    "zip":  "desktop/VsgDesktop-1.67.0.zip",
-    "notes":  "1.67: Laptop 1366x768: Trefferliste mind. 5 Zeilen, kompaktere Angaben, Ansicht → Schriftgröße (automatisch kleiner auf kleinen Monitoren).",
+    "version":  "1.68.0",
+    "zip":  "desktop/VsgDesktop-1.68.0.zip",
+    "notes":  "1.68: Direkter Einrichtungs-QR-Code mit Datenbank-Passwort entfernt; Geraete nur noch per VSG-Server-Einmal-Code einrichten (Benutzer -\u003e Geraete). Tablet meldet sich jetzt wie VSG Handy mit Benutzer und Passwort am VSG-Server an (ab App 2.61 / Server 0.6.0). Keine Datenbankaenderung.",
     "date":  "2026-12-04"
 }
