@@ -1,7 +1,7 @@
 {
-    "versionCode":  61,
-    "versionName":  "2.59",
-    "apk":  "app/Scheibenauswertung-2.59.apk",
-    "notes":  "2.59: Am PC gelöschte Runden im Verlauf erneut übertragen (Rückfrage, über den VSG-Server, Eintrag im Änderungsverlauf). Freigegebene Runden verschwinden aus dem Verlauf.",
+    "versionCode":  62,
+    "versionName":  "2.60",
+    "apk":  "app/Scheibenauswertung-2.60.apk",
+    "notes":  "2.60: Startpasswort in VSG Handy – nach der ersten Anmeldung über den VSG-Server sofort eigenes Passwort festlegen. Braucht VSG-Server 0.4.0.",
     "date":  "2026-12-04"
 }
