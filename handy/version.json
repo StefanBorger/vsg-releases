@@ -1,7 +1,7 @@
 {
-    "versionCode":  63,
-    "versionName":  "2.61",
-    "apk":  "handy/Scheibenauswertung-Handy-2.61.apk",
-    "notes":  "2.61: Direkter Einrichtungs-QR-Code mit Datenbank-Passwort entfernt; Geraete nur noch per VSG-Server-Einmal-Code einrichten. Tablet meldet sich jetzt wie VSG Handy mit Benutzer und Passwort am VSG-Server an (ab VSG-Server 0.6.0; mit aelterem Server arbeitet das Tablet vorerst ohne Anmeldung weiter).",
-    "date":  "2026-12-04"
+    "versionCode":  64,
+    "versionName":  "2.62",
+    "apk":  "handy/Scheibenauswertung-Handy-2.62.apk",
+    "notes":  "VSG Handy 2.62: schnell fotografieren. Nach dem Foto geht es von selbst zum naechsten Schuetzen, die Liste zeigt eine Ampel (gruen passt, gelb Trefferzahl weicht ab, rot nicht erkannt - neu fotografieren). Pruefen am Handy ist freiwillig, geprueft wird in VSG Desktop. Tablet unveraendert.",
+    "date":  "2026-12-07"
 }
