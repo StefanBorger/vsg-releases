@@ -1,6 +1,8 @@
 {
-  "version": "0.8.0",
-  "datei": "vsg-server-0.8.0-linux-x86_64",
-  "sha256": "ecdb1880093f949726911711b3688ffbdf654ebb3296c87f6237853581bf0773",
-  "neuerungen": "Wer alleine geschossen hat (Schütze und Aufsicht), gibt die eigene Scheibe nicht selbst frei. Benutzer mit ‚darf freigeben‘ dürfen alle offenen Scheiben bearbeiten und Scheiben und Runden löschen. Passt zu VSG Desktop 1.70."
+  "version": "0.9.0",
+  "datei": "vsg-server-0.9.0-linux-x86_64",
+  "sha256": "b06fc9d7436c6a0011f350c7d8effa72f6d3fc785b8738e00b463438eebec347",
+  "erkennung": "vsg-erkennung-0.9.0-linux-x86_64",
+  "erkennung_sha256": "ced24bce23d62312e0537eb1d82d7aad0f9ec479f38fbd1808185c7c39a7f0df",
+  "neuerungen": "iPhone-Web-App (VSG Handy im Browser) unter /web/, Treffererkennung auf dem Server. Passt zu VSG Desktop 1.71."
 }

@@ -5,7 +5,8 @@
 #
 # Was passiert:
 #   1. Pakete (Qt-Bibliotheken, PostgreSQL-Treiber, psql) installieren
-#   2. Programm aus vsg-releases holen (Pruefsumme wird geprueft) nach /opt/vsg-server
+#   2. Programm (und ab 0.9.0 das Hilfsprogramm vsg-erkennung) aus vsg-releases holen (Pruefsumme wird geprueft)
+#      nach /opt/vsg-server
 #   3. Datenbank-Rolle vsg-server mit neuem, zufaelligem Passwort und die api_-Tabellen anlegen
 #      (fragt nach dem Passwort eines Datenbank-Administrators, z. B. postgres; es wird nicht gespeichert)
 #   4. Einstellungen nach /etc/vsg-server/vsg-server.conf (nur root und der Dienst koennen sie lesen)
@@ -36,7 +37,8 @@ pick() {
     done
 }
 PKGS="curl ca-certificates postgresql-client libqt6sql6-psql"
-for alt in "libqt6core6t64 libqt6core6" "libqt6network6t64 libqt6network6" "libqt6sql6t64 libqt6sql6"; do
+# Gui (ab 0.9.0) fuer das Hilfsprogramm vsg-erkennung (Treffererkennung der iPhone-Web-App)
+for alt in "libqt6core6t64 libqt6core6" "libqt6network6t64 libqt6network6" "libqt6sql6t64 libqt6sql6" "libqt6gui6t64 libqt6gui6"; do
     p=$(pick $alt); [ -n "$p" ] || die "Paket nicht gefunden: $alt"; PKGS="$PKGS $p"
 done
 DEBIAN_FRONTEND=noninteractive apt-get install -y -qq $PKGS >/dev/null
@@ -52,6 +54,14 @@ FILE=$(sed -n 's/.*"datei" *: *"\([A-Za-z0-9._-]*\)".*/\1/p' "$TMP/version.json"
 curl -fsSL "$BASE/$FILE" -o "$TMP/vsg-server"
 echo "$SHA  $TMP/vsg-server" | sha256sum -c --quiet || die "Pruefsumme stimmt nicht."
 install -m 755 "$TMP/vsg-server" "$DIR/vsg-server"
+EFILE=$(sed -n 's/.*"erkennung" *: *"\([A-Za-z0-9._-]*\)".*/\1/p' "$TMP/version.json")
+ESHA=$(sed -n 's/.*"erkennung_sha256" *: *"\([0-9a-f]*\)".*/\1/p' "$TMP/version.json")
+if [ -n "$EFILE" ] && [ -n "$ESHA" ]; then
+    curl -fsSL "$BASE/$EFILE" -o "$TMP/vsg-erkennung"
+    echo "$ESHA  $TMP/vsg-erkennung" | sha256sum -c --quiet || die "Pruefsumme von vsg-erkennung stimmt nicht."
+    install -m 755 "$TMP/vsg-erkennung" "$DIR/vsg-erkennung"
+    "$DIR/vsg-erkennung" --version || die "vsg-erkennung startet nicht (fehlende Bibliothek?)."
+fi
 for f in update.sh vsg-server-einrichten.sql vsg-server.service vsg-server-update.service vsg-server-update.timer; do
     curl -fsSL "$BASE/$f" -o "$DIR/$f"
 done
