@@ -1,6 +1,6 @@
 {
-  "version": "0.7.0",
-  "datei": "vsg-server-0.7.0-linux-x86_64",
-  "sha256": "73db05e3a8ec791c1ec497b5d9c688a69d5ea0e2f51d41fd21cc544183dbb37a",
-  "neuerungen": "Admins können in VSG Desktop 1.69 für andere Benutzer ein Passwort setzen (setUserPasswordByAdmin). Passt zu VSG Desktop 1.69."
+  "version": "0.8.0",
+  "datei": "vsg-server-0.8.0-linux-x86_64",
+  "sha256": "ecdb1880093f949726911711b3688ffbdf654ebb3296c87f6237853581bf0773",
+  "neuerungen": "Wer alleine geschossen hat (Schütze und Aufsicht), gibt die eigene Scheibe nicht selbst frei. Benutzer mit ‚darf freigeben‘ dürfen alle offenen Scheiben bearbeiten und Scheiben und Runden löschen. Passt zu VSG Desktop 1.70."
 }
