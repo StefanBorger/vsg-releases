@@ -1,6 +1,6 @@
 {
-    "version":  "1.68.0",
-    "zip":  "desktop/VsgDesktop-1.68.0.zip",
-    "notes":  "1.68: Direkter Einrichtungs-QR-Code mit Datenbank-Passwort entfernt; Geraete nur noch per VSG-Server-Einmal-Code einrichten (Benutzer -\u003e Geraete). Tablet meldet sich jetzt wie VSG Handy mit Benutzer und Passwort am VSG-Server an (ab App 2.61 / Server 0.6.0). Keine Datenbankaenderung.",
-    "date":  "2026-12-04"
+    "version":  "1.69.0",
+    "zip":  "desktop/VsgDesktop-1.69.0.zip",
+    "notes":  "Benutzerverwaltung: Admins koennen mit Passwort setzen fuer einen anderen Benutzer ein bestimmtes Passwort festlegen, auf Wunsch mit Pflicht, danach ein eigenes festzulegen. Das Passwort von vsg-admin setzt nur vsg-admin. Ueber den VSG-Server braucht das VSG-Server 0.7.0. Keine Datenbankaenderung.",
+    "date":  "2026-12-07"
 }
