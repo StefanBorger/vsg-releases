@@ -1,6 +1,6 @@
 {
-  "version": "0.6.0",
-  "datei": "vsg-server-0.6.0-linux-x86_64",
-  "sha256": "37c0f638b94ea5393a1f8d1d31bca747ff8a147539827d400d58e05a5ffc4170",
-  "neuerungen": "Tablet meldet sich wie VSG Handy mit Benutzer und Passwort an (Startpasswort, 30 Tage Sitzung). Tablets ohne Anmeldung (App 2.60 und aelter) bekommen den Hinweis, die App zu aktualisieren. Passt zu VSG Desktop 1.68 und App 2.61."
+  "version": "0.7.0",
+  "datei": "vsg-server-0.7.0-linux-x86_64",
+  "sha256": "73db05e3a8ec791c1ec497b5d9c688a69d5ea0e2f51d41fd21cc544183dbb37a",
+  "neuerungen": "Admins können in VSG Desktop 1.69 für andere Benutzer ein Passwort setzen (setUserPasswordByAdmin). Passt zu VSG Desktop 1.69."
 }
