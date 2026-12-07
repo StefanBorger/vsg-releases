@@ -1,6 +1,6 @@
 {
-    "version":  "1.69.0",
-    "zip":  "desktop/VsgDesktop-1.69.0.zip",
-    "notes":  "Benutzerverwaltung: Admins koennen mit Passwort setzen fuer einen anderen Benutzer ein bestimmtes Passwort festlegen, auf Wunsch mit Pflicht, danach ein eigenes festzulegen. Das Passwort von vsg-admin setzt nur vsg-admin. Ueber den VSG-Server braucht das VSG-Server 0.7.0. Keine Datenbankaenderung.",
+    "version":  "1.70.0",
+    "zip":  "desktop/VsgDesktop-1.70.0.zip",
+    "notes":  "Freigeben: Wer alleine geschossen hat (Schuetze und Aufsicht), gibt seine eigene Scheibe nicht selbst frei; das macht ein anderer Admin oder ein Benutzer mit darf freigeben. Benutzer mit darf freigeben duerfen jetzt auch alle offenen Scheiben bearbeiten und Scheiben und Runden loeschen. Ueber den VSG-Server braucht das VSG-Server 0.8.0. Keine Datenbankaenderung.",
     "date":  "2026-12-07"
 }
