@@ -1,8 +1,8 @@
 {
-  "version": "0.9.0",
-  "datei": "vsg-server-0.9.0-linux-x86_64",
-  "sha256": "b06fc9d7436c6a0011f350c7d8effa72f6d3fc785b8738e00b463438eebec347",
-  "erkennung": "vsg-erkennung-0.9.0-linux-x86_64",
-  "erkennung_sha256": "ced24bce23d62312e0537eb1d82d7aad0f9ec479f38fbd1808185c7c39a7f0df",
-  "neuerungen": "iPhone-Web-App (VSG Handy im Browser) unter /web/, Treffererkennung auf dem Server. Passt zu VSG Desktop 1.71."
+  "version": "0.9.1",
+  "datei": "vsg-server-0.9.1-linux-x86_64",
+  "sha256": "6046c411c3d1a56a2107396f2572619090d056551c7fffef687045b13b3cd17f",
+  "erkennung": "vsg-erkennung-0.9.1-linux-x86_64",
+  "erkennung_sha256": "652724f82f8653458b3dc50591803e0d531edfa568643fa0011a7fad37b5b9fc",
+  "neuerungen": "iPhone-Web-App: schnell fotografieren, Erkennung im Hintergrund, Ampel statt Prüfpflicht. Passt zu VSG Desktop 1.71."
 }
