@@ -1,8 +1,8 @@
 {
-  "version": "0.9.1",
-  "datei": "vsg-server-0.9.1-linux-x86_64",
-  "sha256": "6046c411c3d1a56a2107396f2572619090d056551c7fffef687045b13b3cd17f",
-  "erkennung": "vsg-erkennung-0.9.1-linux-x86_64",
-  "erkennung_sha256": "652724f82f8653458b3dc50591803e0d531edfa568643fa0011a7fad37b5b9fc",
-  "neuerungen": "iPhone-Web-App: schnell fotografieren, Erkennung im Hintergrund, Ampel statt Prüfpflicht. Passt zu VSG Desktop 1.71."
+  "version": "0.9.2",
+  "datei": "vsg-server-0.9.2-linux-x86_64",
+  "sha256": "b7397cbfa284fb2a2f60706d2121ac41dd98aebf6837416ed0f020948f9df84f",
+  "erkennung": "vsg-erkennung-0.9.2-linux-x86_64",
+  "erkennung_sha256": "f7a84dc4bbcb4ecad67d6c29e7c437df1c613554bef71ac54f368bb086bc8bfe",
+  "neuerungen": "Web-App auch für Android mit eigener Anleitung. Passt zu VSG Desktop 1.72."
 }
