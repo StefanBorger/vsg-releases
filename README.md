@@ -3,7 +3,7 @@
 Fertige Programme fuer das automatische Update (der Quellcode liegt in privaten Repos).
 
 - `app/`: Tablet-App Scheibenauswertung (APK), `version.json` und Dokumentation
-- `handy/`: Handy-Variante VSG Handy (APK) und `version.json` (ab 2.49)
+- `handy/`: Handy-Variante VSG Handy (APK) und `version.json` (ab 2.49), `iPhone-Anleitung.pdf` fuer VSG Handy auf dem iPhone (Web-App des VSG-Servers)
 - `desktop/`: VSG Desktop fuer Windows (ZIP, einfach entpacken) und `version.json`
 - `server/`: VSG-Server fuer den Debian-Server im Heimnetz (Linux x86_64), `install.sh`, `version.json`; aktualisiert sich jede Nacht selbst
 
