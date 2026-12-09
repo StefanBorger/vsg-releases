@@ -1,6 +1,6 @@
 {
-    "version":  "1.73.0",
-    "zip":  "desktop/VsgDesktop-1.73.0.zip",
-    "notes":  "Handy einrichten: zweiter QR-Code mit der Web-App-Adresse (iPhone, Android ohne APK) zum Scannen mit der Kamera",
-    "date":  "2026-12-08"
+    "version":  "1.74.0",
+    "zip":  "desktop/VsgDesktop-1.74.0.zip",
+    "notes":  "Anmeldung ueber den VSG-Server gilt jetzt 365 statt 30 Tage (Server 0.9.3); Handbuch und Tablet-App-Doku angepasst",
+    "date":  "2026-12-09"
 }
