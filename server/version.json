@@ -1,8 +1,8 @@
 {
-  "version": "0.10.1",
-  "datei": "vsg-server-0.10.1-linux-x86_64",
-  "sha256": "816f023508f3da27ffa3835ecd14f3d4211a9b1e74e094387e3b6d3d75b4f171",
-  "erkennung": "vsg-erkennung-0.10.0-linux-x86_64",
-  "erkennung_sha256": "a60889afe77af10b7e340fa27b24df7d541c72329f03fe1e0c66e403f0c7078a",
-  "neuerungen": "Web-App überträgt Runden auch bei schwachem Netz (mobile Daten, Vereins-WLAN): Abbruch erst nach 1 Minute Stillstand, Fortschritt in MB; Server protokolliert abgebrochene Uploads."
+  "version": "0.10.2",
+  "datei": "vsg-server-0.10.2-linux-x86_64",
+  "sha256": "12d896cdc236492236f8d2549a2330dc37af0490febb0ac82b68d1b70d9d0efa",
+  "erkennung": "vsg-erkennung-0.10.2-linux-x86_64",
+  "erkennung_sha256": "db0422fa0d0218246ba41ec1c7bd2fb4021ffa6e17085f26034339abf0e2ed9f",
+  "neuerungen": "Hybrid-Lochsuche: Die Erkennung prüft bei großen Krüger-Scheiben jeden Lochkandidaten zusätzlich mit einem gelernten Prüfer (deutlich weniger Fehltreffer, gleiche Ergebnisse bei den Beispielbildern)."
 }
