@@ -1,6 +1,6 @@
 {
-    "version":  "1.74.0",
-    "zip":  "desktop/VsgDesktop-1.74.0.zip",
-    "notes":  "Anmeldung ueber den VSG-Server gilt jetzt 365 statt 30 Tage (Server 0.9.3); Handbuch und Tablet-App-Doku angepasst",
+    "version":  "1.75.0",
+    "zip":  "desktop/VsgDesktop-1.75.0.zip",
+    "notes":  "Hilfe → Download-Adressen: Links zu VSG Desktop, Web-App (iPhone/Android), Anleitungen und APKs zum Kopieren",
     "date":  "2026-12-09"
 }
