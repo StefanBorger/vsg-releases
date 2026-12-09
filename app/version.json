@@ -1,7 +1,7 @@
 {
-    "versionCode":  64,
-    "versionName":  "2.62",
-    "apk":  "app/Scheibenauswertung-2.62.apk",
-    "notes":  "VSG Handy 2.62: schnell fotografieren. Nach dem Foto geht es von selbst zum naechsten Schuetzen, die Liste zeigt eine Ampel (gruen passt, gelb Trefferzahl weicht ab, rot nicht erkannt - neu fotografieren). Pruefen am Handy ist freiwillig, geprueft wird in VSG Desktop. Tablet unveraendert.",
-    "date":  "2026-12-07"
+    "versionCode":  65,
+    "versionName":  "2.63",
+    "apk":  "app/Scheibenauswertung-2.63.apk",
+    "notes":  "Hybrid-Lochsuche: ein gelernter Prüfer prüft jede mögliche Trefferstelle (an 25 Stand-Scheiben 442 statt 420 von 489 Löchern richtig, 11 statt 57 Fehltreffer, keine Scheibe schlechter). Abschaltbar unter Einstellungen -\u003e Auswertung -\u003e Hybrid-Lochsuche. Fotos ohne schwarzen Hintergrund werden wie bisher ausgewertet.",
+    "date":  "2026-12-09"
 }
