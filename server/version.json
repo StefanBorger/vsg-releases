@@ -1,8 +1,8 @@
 {
-  "version": "0.9.3",
-  "datei": "vsg-server-0.9.3-linux-x86_64",
-  "sha256": "d2d151860910135f955341536e207932c9af467096b61d0356042911bf6a85cc",
-  "erkennung": "vsg-erkennung-0.9.3-linux-x86_64",
-  "erkennung_sha256": "7eff5c9b420d38f123e0c5e3b259bea84c384ae608f0b2d5d456bce59ec93eb2",
-  "neuerungen": "Anmeldung gilt 365 statt 30 Tage und verlängert sich bei Benutzung.."
+  "version": "0.10.0",
+  "datei": "vsg-server-0.10.0-linux-x86_64",
+  "sha256": "e25586a65c6d846209d199dac54f5e00abdb6208a2e8e6a2f68dff19287612fb",
+  "erkennung": "vsg-erkennung-0.10.0-linux-x86_64",
+  "erkennung_sha256": "a60889afe77af10b7e340fa27b24df7d541c72329f03fe1e0c66e403f0c7078a",
+  "neuerungen": "Sicherheit: Waffen ohne Seriennummer an Tablet/Handy/Web-App, Schutz gegen Überlastung, Erkennung im Hintergrund, Code-Sperre je Absender."
 }
