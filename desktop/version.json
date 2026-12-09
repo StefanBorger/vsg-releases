@@ -1,6 +1,6 @@
 {
-    "version":  "1.75.0",
-    "zip":  "desktop/VsgDesktop-1.75.0.zip",
-    "notes":  "Hilfe → Download-Adressen: Links zu VSG Desktop, Web-App (iPhone/Android), Anleitungen und APKs zum Kopieren",
+    "version":  "1.76.0",
+    "zip":  "desktop/VsgDesktop-1.76.0.zip",
+    "notes":  "Handbuch: Sicherheit des VSG-Servers 0.10.0 (Waffen ohne Seriennummer an Tablet/Handy/Web-App, Überlastschutz, Code-Sperre je Absender). Keine Datenbankänderung.",
     "date":  "2026-12-09"
 }
