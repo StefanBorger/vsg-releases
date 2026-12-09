@@ -1,8 +1,8 @@
 {
-  "version": "0.9.2",
-  "datei": "vsg-server-0.9.2-linux-x86_64",
-  "sha256": "b7397cbfa284fb2a2f60706d2121ac41dd98aebf6837416ed0f020948f9df84f",
-  "erkennung": "vsg-erkennung-0.9.2-linux-x86_64",
-  "erkennung_sha256": "f7a84dc4bbcb4ecad67d6c29e7c437df1c613554bef71ac54f368bb086bc8bfe",
-  "neuerungen": "Web-App auch für Android mit eigener Anleitung. Passt zu VSG Desktop 1.72."
+  "version": "0.9.3",
+  "datei": "vsg-server-0.9.3-linux-x86_64",
+  "sha256": "d2d151860910135f955341536e207932c9af467096b61d0356042911bf6a85cc",
+  "erkennung": "vsg-erkennung-0.9.3-linux-x86_64",
+  "erkennung_sha256": "7eff5c9b420d38f123e0c5e3b259bea84c384ae608f0b2d5d456bce59ec93eb2",
+  "neuerungen": "Anmeldung gilt 365 statt 30 Tage und verlängert sich bei Benutzung.."
 }
