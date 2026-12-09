@@ -37,7 +37,8 @@ erkennung() {
             fi
         done
     fi
-    if [ -x "$DIR/vsg-erkennung" ] && echo "$esha  $DIR/vsg-erkennung" | sha256sum -c --quiet 2>/dev/null; then
+    # nur pruefen, ob die vorhandene schon die neue ist (mit --quiet schrieb sha256sum dabei "FEHLSCHLAG", obwohl alles gut ist)
+    if [ -x "$DIR/vsg-erkennung" ] && echo "$esha  $DIR/vsg-erkennung" | sha256sum -c --status 2>/dev/null; then
         return 0
     fi
     curl -fsSL --max-time 300 "$BASE/$efile" -o "$TMP/vsg-erkennung" || return 1
