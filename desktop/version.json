@@ -1,6 +1,6 @@
 {
-    "version":  "1.76.0",
-    "zip":  "desktop/VsgDesktop-1.76.0.zip",
-    "notes":  "Handbuch: Sicherheit des VSG-Servers 0.10.0 (Waffen ohne Seriennummer an Tablet/Handy/Web-App, Überlastschutz, Code-Sperre je Absender). Keine Datenbankänderung.",
+    "version":  "1.77.0",
+    "zip":  "desktop/VsgDesktop-1.77.0.zip",
+    "notes":  "Handbuch: Web-App überträgt auch bei schwachem Netz (VSG-Server 0.10.1). Nur Handbuch geändert; keine Datenbankänderung, keine direkte Anmeldung nötig",
     "date":  "2026-12-09"
 }
