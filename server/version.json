@@ -1,8 +1,8 @@
 {
-  "version": "0.10.2",
-  "datei": "vsg-server-0.10.2-linux-x86_64",
-  "sha256": "12d896cdc236492236f8d2549a2330dc37af0490febb0ac82b68d1b70d9d0efa",
+  "version": "0.12.0",
+  "datei": "vsg-server-0.12.0-linux-x86_64",
+  "sha256": "6c8b2a59b07a34eb081d4b856857606cd2a35189c52c2844d79bec3db7e16178",
   "erkennung": "vsg-erkennung-0.10.2-linux-x86_64",
   "erkennung_sha256": "db0422fa0d0218246ba41ec1c7bd2fb4021ffa6e17085f26034339abf0e2ed9f",
-  "neuerungen": "Hybrid-Lochsuche: Die Erkennung prüft bei großen Krüger-Scheiben jeden Lochkandidaten zusätzlich mit einem gelernten Prüfer (deutlich weniger Fehltreffer, gleiche Ergebnisse bei den Beispielbildern)."
+  "neuerungen": "Benutzer umbenennen ändert den Namen überall, Löschen nur ohne Runden (Desktop 1.79). Web-App 0.12.0: Standort robuster – GPS, WLAN und Mobilfunk gleichzeitig, schon bei der Vorbereitung, nach dem Start bis 20 Minuten Nachsuche bis 30 m genau."
 }
