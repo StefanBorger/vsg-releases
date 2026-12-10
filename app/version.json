@@ -1,7 +1,7 @@
 {
-    "versionCode":  66,
-    "versionName":  "2.64",
-    "apk":  "app/Scheibenauswertung-2.64.apk",
-    "notes":  "Umbenannte Benutzer (VSG Desktop 1.79): neuer Name wird beim Start uebernommen, Runden aus der Warteschlange mit dem alten Namen bekommen den neuen, Anmeldung mit altem Namen geht weiter.",
+    "versionCode":  67,
+    "versionName":  "2.65",
+    "apk":  "app/Scheibenauswertung-2.65.apk",
+    "notes":  "Standort robuster: GPS, WLAN und Mobilfunk gleichzeitig, nach dem Start bis 20 Minuten Nachsuche bis 30 m genau (auch Android 10).",
     "date":  "2026-12-10"
 }
