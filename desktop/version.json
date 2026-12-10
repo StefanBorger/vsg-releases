@@ -1,6 +1,6 @@
 {
-    "version":  "1.79.0",
-    "zip":  "desktop/VsgDesktop-1.79.0.zip",
-    "notes":  "Benutzer umbenennen aendert den Namen ueberall (Runden, Scheiben, Unterschriften, Schuetzen, Verlauf); Loeschen nur fuer Benutzer ohne gespeicherte Runden; Namen ohne Benutzer finden und ersetzen. Braucht VSG-Server 0.11.0, keine Datenbankaenderung.",
+    "version":  "1.80.0",
+    "zip":  "desktop/VsgDesktop-1.80.0.zip",
+    "notes":  "Handbuch: Standort robuster (App 2.65, Web-App 0.12.0).",
     "date":  "2026-12-10"
 }
