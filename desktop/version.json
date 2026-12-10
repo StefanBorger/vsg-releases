@@ -1,6 +1,6 @@
 {
-    "version":  "1.78.0",
-    "zip":  "desktop/VsgDesktop-1.78.0.zip",
-    "notes":  "Hybrid-Lochsuche: ein gelernter Prüfer prüft jede mögliche Trefferstelle (an 25 Stand-Scheiben 442 statt 420 von 489 Löchern richtig, 11 statt 57 Fehltreffer, keine Scheibe schlechter). Abschaltbar unter Datei -\u003e Einstellungen -\u003e Hybrid-Lochsuche. Prüfwerkzeug hybrid_check. Keine Datenbankänderung, kein Datenbank-Update nötig.",
-    "date":  "2026-12-09"
+    "version":  "1.79.0",
+    "zip":  "desktop/VsgDesktop-1.79.0.zip",
+    "notes":  "Benutzer umbenennen aendert den Namen ueberall (Runden, Scheiben, Unterschriften, Schuetzen, Verlauf); Loeschen nur fuer Benutzer ohne gespeicherte Runden; Namen ohne Benutzer finden und ersetzen. Braucht VSG-Server 0.11.0, keine Datenbankaenderung.",
+    "date":  "2026-12-10"
 }
