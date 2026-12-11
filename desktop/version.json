@@ -1,6 +1,6 @@
 {
-    "version":  "1.82.0",
-    "zip":  "desktop/VsgDesktop-1.82.0.zip",
-    "notes":  "Suchfeld auch in Freigaben und Änderungsverlauf und im Protokoll (alle Wörter, x von y, Strg+F; Löschen/Kopieren nur gefundene Einträge). Strg+A markiert in allen Verwaltungen nur sichtbare Zeilen. Keine Datenbankänderung.",
+    "version":  "1.83.0",
+    "zip":  "desktop/VsgDesktop-1.83.0.zip",
+    "notes":  "Alle Treffer auf der Scheibe entfernen: neuer Knopf neben \u0027Treffer entfernen\u0027 (auch Bearbeiten-Menue), mit Rueckfrage; danach Loecher selbst setzen. Speichern wie sonst, \u0027Verwerfen\u0027 holt die Treffer zurueck. Keine Datenbankaenderung.",
     "date":  "2026-12-11"
 }

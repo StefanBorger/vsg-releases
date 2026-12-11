@@ -1,7 +1,7 @@
 {
-    "versionCode":  67,
-    "versionName":  "2.65",
-    "apk":  "handy/Scheibenauswertung-Handy-2.65.apk",
-    "notes":  "Standort robuster: GPS, WLAN und Mobilfunk gleichzeitig, nach dem Start bis 20 Minuten Nachsuche bis 30 m genau (auch Android 10).",
-    "date":  "2026-12-10"
+    "versionCode":  68,
+    "versionName":  "2.66",
+    "apk":  "handy/Scheibenauswertung-Handy-2.66.apk",
+    "notes":  "Alle Treffer auf der Scheibe entfernen: Knopf unter der Treffertabelle, mit Rueckfrage; Rueckgaengig in einem Schritt. Tablet und Handy.",
+    "date":  "2026-12-11"
 }
