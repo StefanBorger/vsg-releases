@@ -1,6 +1,6 @@
 {
-    "version":  "1.81.0",
-    "zip":  "desktop/VsgDesktop-1.81.0.zip",
-    "notes":  "Suchfeld in Benutzerverwaltung, Unterschriften, Disziplinen, Vereine und Geräte (VSG-Server): filtert beim Tippen (Groß-/Kleinschreibung egal, alle Wörter müssen vorkommen), Anzeige x von y, Strg+F. Keine Datenbankänderung.",
+    "version":  "1.82.0",
+    "zip":  "desktop/VsgDesktop-1.82.0.zip",
+    "notes":  "Suchfeld auch in Freigaben und Änderungsverlauf und im Protokoll (alle Wörter, x von y, Strg+F; Löschen/Kopieren nur gefundene Einträge). Strg+A markiert in allen Verwaltungen nur sichtbare Zeilen. Keine Datenbankänderung.",
     "date":  "2026-12-11"
 }
