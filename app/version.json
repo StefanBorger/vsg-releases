@@ -1,7 +1,7 @@
 {
-    "versionCode":  68,
-    "versionName":  "2.66",
-    "apk":  "app/Scheibenauswertung-2.66.apk",
-    "notes":  "Alle Treffer auf der Scheibe entfernen: Knopf unter der Treffertabelle, mit Rueckfrage; Rueckgaengig in einem Schritt. Tablet und Handy.",
+    "versionCode":  69,
+    "versionName":  "2.67",
+    "apk":  "app/Scheibenauswertung-2.67.apk",
+    "notes":  "Weniger Verbindungsabbrüche über Mobilfunk: Prüfung des VSG-Servers 8 s mit zweitem Versuch (15 s), bevor die Runde auf dem Gerät bleibt",
     "date":  "2026-12-11"
 }
