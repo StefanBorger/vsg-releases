@@ -1,8 +1,8 @@
 {
-  "version": "0.13.2",
-  "datei": "vsg-server-0.13.2-linux-x86_64",
-  "sha256": "76bcd06b2a4a1b42a4b05a872ad33095a266ce6a2e200af8ea22b32e8fc67680",
-  "erkennung": "vsg-erkennung-0.10.2-linux-x86_64",
-  "erkennung_sha256": "db0422fa0d0218246ba41ec1c7bd2fb4021ffa6e17085f26034339abf0e2ed9f",
-  "neuerungen": "Web-App 0.13.2: kein falsches Rot mehr während Übertragung oder Erkennung (Prüfung wird ausgelassen, solange etwas unterwegs ist). Enthält 0.13.1: „Server nicht erreichbar“ erst nach zwei verpassten Prüfungen (8 s + zweiter Versuch 15 s), Abfragen bei Funkloch einmal wiederholt; Server protokolliert Anfragen über 2 s mit „langsam … ms“."
+  "version": "0.14.0",
+  "datei": "vsg-server-0.14.0-linux-x86_64",
+  "sha256": "88783cf22b50fb2cfd9b4bbc54630b1c5f55889274d5c50b21a844cba0c92e35",
+  "erkennung": "vsg-erkennung-0.14.0-linux-x86_64",
+  "erkennung_sha256": "a48bcec94bd31d398afd3fcd45ed62c4c2f2730d851089db348e2ecae01481f0",
+  "neuerungen": "Web-App 0.14.0: jedes Foto geht nur noch einmal übers Netz. Der Server merkt sich die Fotos aus der Erkennung (48 Stunden), beim Speichern schickt die Web-App nur Prüfsumme und Treffer; das Trefferbild zeichnet der Server selbst. Fehlt ein Foto auf dem Server, schickt die Web-App automatisch alles. Rund dreimal weniger Daten über Mobilfunk."
 }
