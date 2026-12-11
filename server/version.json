@@ -1,8 +1,8 @@
 {
-  "version": "0.13.1",
-  "datei": "vsg-server-0.13.1-linux-x86_64",
-  "sha256": "ca8c5b21ada106ca97afe78a851dd31823ebe5b04af5f6684aae1dbf6ac1d8d8",
+  "version": "0.13.2",
+  "datei": "vsg-server-0.13.2-linux-x86_64",
+  "sha256": "76bcd06b2a4a1b42a4b05a872ad33095a266ce6a2e200af8ea22b32e8fc67680",
   "erkennung": "vsg-erkennung-0.10.2-linux-x86_64",
   "erkennung_sha256": "db0422fa0d0218246ba41ec1c7bd2fb4021ffa6e17085f26034339abf0e2ed9f",
-  "neuerungen": "Web-App 0.13.1: weniger Verbindungsabbrüche über Mobilfunk – „Server nicht erreichbar“ erst nach zwei verpassten Prüfungen (je 8 s + zweiter Versuch 15 s), Abfragen werden bei einem Funkloch einmal wiederholt. Server schreibt Anfragen über 2 s mit „langsam … ms“ ins Protokoll."
+  "neuerungen": "Web-App 0.13.2: kein falsches Rot mehr während Übertragung oder Erkennung (Prüfung wird ausgelassen, solange etwas unterwegs ist). Enthält 0.13.1: „Server nicht erreichbar“ erst nach zwei verpassten Prüfungen (8 s + zweiter Versuch 15 s), Abfragen bei Funkloch einmal wiederholt; Server protokolliert Anfragen über 2 s mit „langsam … ms“."
 }
