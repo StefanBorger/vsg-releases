@@ -1,6 +1,6 @@
 {
-    "version":  "1.84.0",
-    "zip":  "desktop/VsgDesktop-1.84.0.zip",
-    "notes":  "Handbuch: Versionshistorie zu Web-App/Server 0.13.1 und App 2.67 (weniger Verbindungsabbrueche ueber Mobilfunk); keine Programmaenderung",
+    "version":  "1.85.0",
+    "zip":  "desktop/VsgDesktop-1.85.0.zip",
+    "notes":  "1.85: nur Handbuch (Versionshistorie, Anleitungen Web-App 0.13.2)",
     "date":  "2026-12-11"
 }
