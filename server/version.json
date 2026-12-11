@@ -1,8 +1,8 @@
 {
-  "version": "0.13.0",
-  "datei": "vsg-server-0.13.0-linux-x86_64",
-  "sha256": "d19b109d30e1ac2157c2e26778a773c987378728390eb6d28d157c12f0948bb2",
+  "version": "0.13.1",
+  "datei": "vsg-server-0.13.1-linux-x86_64",
+  "sha256": "ca8c5b21ada106ca97afe78a851dd31823ebe5b04af5f6684aae1dbf6ac1d8d8",
   "erkennung": "vsg-erkennung-0.10.2-linux-x86_64",
   "erkennung_sha256": "db0422fa0d0218246ba41ec1c7bd2fb4021ffa6e17085f26034339abf0e2ed9f",
-  "neuerungen": "Web-App 0.13.0: neuer Knopf „Alle Treffer entfernen“ – löscht alle Treffer der Scheibe nach Rückfrage, wird erst mit „Speichern“ übernommen, bei freigegebenen Scheiben gesperrt (wie Desktop 1.83 und App 2.66)."
+  "neuerungen": "Web-App 0.13.1: weniger Verbindungsabbrüche über Mobilfunk – „Server nicht erreichbar“ erst nach zwei verpassten Prüfungen (je 8 s + zweiter Versuch 15 s), Abfragen werden bei einem Funkloch einmal wiederholt. Server schreibt Anfragen über 2 s mit „langsam … ms“ ins Protokoll."
 }
