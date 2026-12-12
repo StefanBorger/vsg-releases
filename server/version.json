@@ -1,8 +1,8 @@
 {
-  "version": "0.14.2",
-  "datei": "vsg-server-0.14.2-linux-x86_64",
-  "sha256": "82b09072618037b0851dd0075dd1e5c237a14d6575090f543d900e8027c84420",
+  "version": "0.15.0",
+  "datei": "vsg-server-0.15.0-linux-x86_64",
+  "sha256": "925b79401c621bf6d1e428f33824dc9ced3265a6d5ffce4bbb349d52468a278f",
   "erkennung": "vsg-erkennung-0.14.0-linux-x86_64",
   "erkennung_sha256": "a48bcec94bd31d398afd3fcd45ed62c4c2f2730d851089db348e2ecae01481f0",
-  "neuerungen": "Web-App 0.14.2: Eine Runde wird nie mehr zweimal gleichzeitig gesendet (vorher konnte ein abgebrochener Doppel-Upload eine angekommene Runde als „noch nicht übertragen“ hängen lassen). Alte hängende Einträge werden beim Server nachgefragt und abgehakt. Enthält 0.14.1."
+  "neuerungen": "Web-App 0.15.0: Scheiben ohne Warten – „Scheibe übernehmen“ und „Runde beenden“ gehen sofort, Erkennung und Übertragung laufen im Hintergrund weiter (solange die Web-App offen ist). Verlauf zeigt den Stand, laufende Einträge lassen sich ansehen. „Treffer prüfen“ wartet auf die Erkennung und erlaubt Korrekturen. Hochwischen auf dem Foto scrollt die Seite. Nicht erkannte Scheiben werden mit Originalfoto gespeichert (am PC auswerten). Enthält 0.14.2."
 }
