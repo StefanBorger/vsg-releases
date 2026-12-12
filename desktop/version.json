@@ -1,6 +1,6 @@
 {
-    "version":  "1.88.0",
-    "zip":  "desktop/VsgDesktop-1.88.0.zip",
-    "notes":  "1.88: Handbuch aktualisiert (Web-App/Server 0.14.2: eine Runde wird nie mehr doppelt gleichzeitig gesendet; hängende Einträge „noch nicht übertragen“ werden abgehakt). VSG Desktop selbst unverändert.",
+    "version":  "1.89.0",
+    "zip":  "desktop/VsgDesktop-1.89.0.zip",
+    "notes":  "1.89: Scheiben ohne Warten (Tablet/VSG Handy 2.70, Web-App/Server 0.15.0). Nicht erkannte Scheiben kommen mit Originalfoto an und sind rot mit ",
     "date":  "2026-12-12"
 }

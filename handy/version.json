@@ -1,7 +1,7 @@
 {
-    "versionCode":  71,
-    "versionName":  "2.69",
-    "apk":  "handy/Scheibenauswertung-Handy-2.69.apk",
-    "notes":  "Schon angekommene Runden werden nicht erneut hochgeladen: vor dem Senden fragt die App beim Server nach",
+    "versionCode":  72,
+    "versionName":  "2.70",
+    "apk":  "handy/Scheibenauswertung-Handy-2.70.apk",
+    "notes":  "Scheiben ohne Warten: ",
     "date":  "2026-12-12"
 }
