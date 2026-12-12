@@ -1,6 +1,6 @@
 {
     "version":  "1.89.0",
     "zip":  "desktop/VsgDesktop-1.89.0.zip",
-    "notes":  "1.89: Scheiben ohne Warten (Tablet/VSG Handy 2.70, Web-App/Server 0.15.0). Nicht erkannte Scheiben kommen mit Originalfoto an und sind rot mit ",
+    "notes":  "Desktop 1.89: Hinweis „nicht erkannt“ bei Scheiben, die die Erkennung nicht geschafft hat (Neu erkennen oder Kalibrieren); Handbuch aktualisiert (Scheiben ohne Warten, App 2.70 / Web-App 0.15.0).",
     "date":  "2026-12-12"
 }
