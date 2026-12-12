@@ -1,7 +1,7 @@
 {
-    "versionCode":  70,
-    "versionName":  "2.68",
-    "apk":  "handy/Scheibenauswertung-Handy-2.68.apk",
-    "notes":  "Kein falsches Rot während der Übertragung: die Serverprüfung wird ausgelassen, solange eine Runde hochgeladen wird",
-    "date":  "2026-12-11"
+    "versionCode":  71,
+    "versionName":  "2.69",
+    "apk":  "handy/Scheibenauswertung-Handy-2.69.apk",
+    "notes":  "Schon angekommene Runden werden nicht erneut hochgeladen: vor dem Senden fragt die App beim Server nach",
+    "date":  "2026-12-12"
 }

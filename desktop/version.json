@@ -1,6 +1,6 @@
 {
-    "version":  "1.86.0",
-    "zip":  "desktop/VsgDesktop-1.86.0.zip",
-    "notes":  "Handbuch: Web-App 0.14.0 schickt jedes Foto nur einmal",
-    "date":  "2026-12-11"
+    "version":  "1.87.0",
+    "zip":  "desktop/VsgDesktop-1.87.0.zip",
+    "notes":  "1.87: Handbuch aktualisiert (Web-App/Server 0.14.1: schon angekommene Runden werden nicht erneut hochgeladen, Datum = Start der Runde)",
+    "date":  "2026-12-12"
 }
