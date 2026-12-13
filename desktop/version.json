@@ -1,6 +1,6 @@
 {
-    "version":  "1.92.0",
-    "zip":  "desktop/VsgDesktop-1.92.0.zip",
-    "notes":  "Handbuch: Web-App mit Knopf 🏠 zurück zur Runde (VSG-Server 0.18.0). VSG Desktop selbst unverändert. Keine Datenbankänderung.",
+    "version":  "1.93.0",
+    "zip":  "desktop/VsgDesktop-1.93.0.zip",
+    "notes":  "Geraete loeschen: Benutzer -\u003e Geraete (VSG-Server) hat den Knopf Loeschen (nur Admins, mit Rueckfrage, im Aenderungsverlauf). Braucht VSG-Server 0.19.0. Keine Datenbankaenderung.",
     "date":  "2026-12-13"
 }
