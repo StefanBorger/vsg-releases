@@ -1,6 +1,6 @@
 {
-    "version":  "1.89.0",
-    "zip":  "desktop/VsgDesktop-1.89.0.zip",
-    "notes":  "Desktop 1.89: Hinweis „nicht erkannt“ bei Scheiben, die die Erkennung nicht geschafft hat (Neu erkennen oder Kalibrieren); Handbuch aktualisiert (Scheiben ohne Warten, App 2.70 / Web-App 0.15.0).",
-    "date":  "2026-12-12"
+    "version":  "1.90.0",
+    "zip":  "desktop/VsgDesktop-1.90.0.zip",
+    "notes":  "Absender und Gerät je Runde: VSG Desktop zeigt bei jeder Runde, welcher angemeldete Benutzer sie von welchem Gerät geschickt hat (Angaben zur Runde, Tooltip in der Liste, CSV-Spalten Geschickt von und Gerät). Braucht VSG-Server 0.16.0; danach einmal als vsg-admin Datei - Datenbank aktualisieren (über VSG-Server).",
+    "date":  "2026-12-13"
 }
