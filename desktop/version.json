@@ -1,6 +1,6 @@
 {
-    "version":  "1.90.0",
-    "zip":  "desktop/VsgDesktop-1.90.0.zip",
-    "notes":  "Absender und Gerät je Runde: VSG Desktop zeigt bei jeder Runde, welcher angemeldete Benutzer sie von welchem Gerät geschickt hat (Angaben zur Runde, Tooltip in der Liste, CSV-Spalten Geschickt von und Gerät). Braucht VSG-Server 0.16.0; danach einmal als vsg-admin Datei - Datenbank aktualisieren (über VSG-Server).",
+    "version":  "1.90.1",
+    "zip":  "desktop/VsgDesktop-1.90.1.zip",
+    "notes":  "Version 1.90.1: gebaut mit Qt 6.12.1, OpenSSL 4.1 und PostgreSQL-Client 19. Keine neuen Funktionen, keine Datenbankänderung.",
     "date":  "2026-12-13"
 }
