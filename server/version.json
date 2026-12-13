@@ -1,8 +1,8 @@
 {
-  "version": "0.17.0",
-  "datei": "vsg-server-0.17.0-linux-x86_64",
-  "sha256": "d3868b64f5656386de627b8761380b337b291ce63705956a45ea56499996c2cd",
+  "version": "0.18.0",
+  "datei": "vsg-server-0.18.0-linux-x86_64",
+  "sha256": "7494a22dc530dd6b6afb96726aba1955e4f902fb85c7dec409a7a9de0a52617f",
   "erkennung": "vsg-erkennung-0.14.0-linux-x86_64",
   "erkennung_sha256": "a48bcec94bd31d398afd3fcd45ed62c4c2f2730d851089db348e2ecae01481f0",
-  "neuerungen": "Server 0.17.0: Meine Schießen – Tablet/Handy (ab 2.71) und Web-App 0.17.0 zeigen die eigenen Scheiben mit Suche; die Liste bleibt auf dem Gerät, der Server schickt nur Änderungen. Web-App: Daten neu laden meldet, wenn der Server nicht erreichbar ist. Keine Datenbankänderung."
+  "neuerungen": "Server 0.18.0: Web-App mit Knopf 🏠 oben – bringt aus Meine Schießen, Verlauf und Einstellungen mit einem Tipp zurück zur Runde. Keine Datenbankänderung."
 }
