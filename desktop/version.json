@@ -1,6 +1,6 @@
 {
-    "version":  "1.94.0",
-    "zip":  "desktop/VsgDesktop-1.94.0.zip",
-    "notes":  "Ralph-Modus (Datei - Einstellungen, Standard an): Klick auf eine Scheibe zeigt 3 Sekunden Ralph statt des Trefferbilds, ab 180 Ringen mit Medaille, 170-179 Daumen hoch, darunter Das war nix. Gebaut mit Qt 6.12.1. Keine Datenbankaenderung.",
+    "version":  "1.95.0",
+    "zip":  "desktop/VsgDesktop-1.95.0.zip",
+    "notes":  "Ralph-Modus einstellbar (Datei - Einstellungen): Standard jetzt einmal nach der Anmeldung fuer die letzte eigene Scheibe, wahlweise bei jedem Klick; Dauer in Sekunden und Ringwerte fuer Medaille (180) und Daumen hoch (170) einstellbar. Gebaut mit Qt 6.12.1. Keine Datenbankaenderung.",
     "date":  "2026-12-13"
 }
