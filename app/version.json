@@ -1,7 +1,7 @@
 {
-    "versionCode":  72,
-    "versionName":  "2.70",
-    "apk":  "app/Scheibenauswertung-2.70.apk",
-    "notes":  "App/Handy 2.70: Scheiben ohne Warten – „Scheibe übernehmen“ und „Runde beenden“ gehen sofort, Erkennung, Trefferbild und Übertragung laufen im Hintergrund; der Verlauf zeigt je Runde den Stand, laufende Einträge lassen sich ansehen; nicht erkannte Scheiben werden mit Originalfoto übertragen.",
-    "date":  "2026-12-12"
+    "versionCode":  73,
+    "versionName":  "2.71",
+    "apk":  "app/Scheibenauswertung-2.71.apk",
+    "notes":  "2.71: Meine Schiessen - eigene Scheiben mit Suche, auf dem Geraet gespeichert, nur Aenderungen vom VSG-Server (ab Server 0.17.0)",
+    "date":  "2026-12-13"
 }
