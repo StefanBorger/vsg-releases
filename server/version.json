@@ -1,8 +1,8 @@
 {
-  "version": "0.18.0",
-  "datei": "vsg-server-0.18.0-linux-x86_64",
-  "sha256": "7494a22dc530dd6b6afb96726aba1955e4f902fb85c7dec409a7a9de0a52617f",
+  "version": "0.19.0",
+  "datei": "vsg-server-0.19.0-linux-x86_64",
+  "sha256": "d880923045d8d062edf5deb66afa4fa10843a68569285804f96b53f1860eb52b",
   "erkennung": "vsg-erkennung-0.14.0-linux-x86_64",
   "erkennung_sha256": "a48bcec94bd31d398afd3fcd45ed62c4c2f2730d851089db348e2ecae01481f0",
-  "neuerungen": "Server 0.18.0: Web-App mit Knopf 🏠 oben – bringt aus Meine Schießen, Verlauf und Einstellungen mit einem Tipp zurück zur Runde. Keine Datenbankänderung."
+  "neuerungen": "Server 0.19.0: VSG Desktop kann unter Benutzer → Geräte (VSG-Server) Geräte auch über den Server löschen. Keine Datenbankänderung, Web-App unverändert."
 }
