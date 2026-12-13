@@ -1,6 +1,6 @@
 {
-    "version":  "1.91.0",
-    "zip":  "desktop/VsgDesktop-1.91.0.zip",
-    "notes":  "1.91: Handbuch zu Meine Schiessen (Tablet/Handy 2.71, Web-App 0.17.0); Programm unveraendert; Qt 6.12.1; keine Datenbankaenderung",
+    "version":  "1.92.0",
+    "zip":  "desktop/VsgDesktop-1.92.0.zip",
+    "notes":  "Handbuch: Web-App mit Knopf 🏠 zurück zur Runde (VSG-Server 0.18.0). VSG Desktop selbst unverändert. Keine Datenbankänderung.",
     "date":  "2026-12-13"
 }
