@@ -1,8 +1,8 @@
 {
-  "version": "0.16.0",
-  "datei": "vsg-server-0.16.0-linux-x86_64",
-  "sha256": "c33b2cc46677e9f97131596511736d8b40b2b0157e0b9a276c5c614c3762a456",
+  "version": "0.17.0",
+  "datei": "vsg-server-0.17.0-linux-x86_64",
+  "sha256": "d3868b64f5656386de627b8761380b337b291ce63705956a45ea56499996c2cd",
   "erkennung": "vsg-erkennung-0.14.0-linux-x86_64",
   "erkennung_sha256": "a48bcec94bd31d398afd3fcd45ed62c4c2f2730d851089db348e2ecae01481f0",
-  "neuerungen": "Server 0.16.0: Bei jeder Runde werden der angemeldete Benutzer (Absender) und das Gerät gespeichert, VSG Desktop 1.90 zeigt beides an. Danach einmal als vsg-admin in VSG Desktop Datei → Datenbank aktualisieren (über VSG-Server). Web-App unverändert (0.15.0)."
+  "neuerungen": "Server 0.17.0: Meine Schießen – Tablet/Handy (ab 2.71) und Web-App 0.17.0 zeigen die eigenen Scheiben mit Suche; die Liste bleibt auf dem Gerät, der Server schickt nur Änderungen. Web-App: Daten neu laden meldet, wenn der Server nicht erreichbar ist. Keine Datenbankänderung."
 }
