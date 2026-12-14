@@ -1,6 +1,6 @@
 {
-    "version":  "1.95.0",
-    "zip":  "desktop/VsgDesktop-1.95.0.zip",
-    "notes":  "Ralph-Modus einstellbar (Datei - Einstellungen): Standard jetzt einmal nach der Anmeldung fuer die letzte eigene Scheibe, wahlweise bei jedem Klick; Dauer in Sekunden und Ringwerte fuer Medaille (180) und Daumen hoch (170) einstellbar. Gebaut mit Qt 6.12.1. Keine Datenbankaenderung.",
-    "date":  "2026-12-13"
+    "version":  "1.96.0",
+    "zip":  "desktop/VsgDesktop-1.96.0.zip",
+    "notes":  "Themes: Ansicht - Theme (auch unten rechts in der Statusleiste, Strg+Umschalt+T). Klassisch, Nachtschicht (dunkel, drei Spalten), Schiessstand (Trefferbild gross links), Vereinsheim (Rundenliste als Seitenleiste), VSG Sauerlach (Vereinsfarben mit Vereinsbanner). Wechsel sofort, wird gespeichert.",
+    "date":  "2026-12-14"
 }
