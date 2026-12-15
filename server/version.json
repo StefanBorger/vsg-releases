@@ -1,8 +1,8 @@
 {
-  "version": "0.20.0",
-  "datei": "vsg-server-0.20.0-linux-x86_64",
-  "sha256": "627bcb0d57e78135ebd4f21b94125e96149132c8d640834084990c275e13cb10",
+  "version": "0.21.0",
+  "datei": "vsg-server-0.21.0-linux-x86_64",
+  "sha256": "922e28d607a39497bdfa8b108293b251beef6856e811fbaec1b524b5464ad270",
   "erkennung": "vsg-erkennung-0.14.0-linux-x86_64",
   "erkennung_sha256": "a48bcec94bd31d398afd3fcd45ed62c4c2f2730d851089db348e2ecae01481f0",
-  "neuerungen": "Server/Web-App 0.20.0: Gemeinsame Runden am Stand (Runde einrichten, andere am selben Ort tragen sich ein, schließen, ein Gerät startet und fotografiert für alle). Nach Runde beenden ist die Maske leer. Datenbank-Stand 197: vsg-admin führt danach einmal Datei → Datenbank aktualisieren (über VSG-Server) aus."
+  "neuerungen": "Server 0.21.0: VSG Desktop 1.98 kann im neuen Reiter Gemeinsame Runden alle Runden sehen, für einen Verein einrichten, Schützen eintragen und ändern, schließen und löschen. Keine Datenbankänderung, Web-App unverändert."
 }
