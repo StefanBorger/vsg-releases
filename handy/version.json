@@ -1,7 +1,7 @@
 {
-    "versionCode":  73,
-    "versionName":  "2.71",
-    "apk":  "handy/Scheibenauswertung-Handy-2.71.apk",
-    "notes":  "2.71: Meine Schiessen - eigene Scheiben mit Suche, auf dem Geraet gespeichert, nur Aenderungen vom VSG-Server (ab Server 0.17.0)",
-    "date":  "2026-12-13"
+    "versionCode":  74,
+    "versionName":  "2.72",
+    "apk":  "handy/Scheibenauswertung-Handy-2.72.apk",
+    "notes":  "Gemeinsame Runden am Stand: Runde einrichten, andere am selben Ort tragen sich ein, schliessen, ein Geraet startet und fotografiert fuer alle. Nach Runde beenden ist die Maske leer.",
+    "date":  "2026-12-15"
 }
