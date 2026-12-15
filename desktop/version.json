@@ -1,6 +1,6 @@
 {
-    "version":  "1.96.0",
-    "zip":  "desktop/VsgDesktop-1.96.0.zip",
-    "notes":  "Themes: Ansicht - Theme (auch unten rechts in der Statusleiste, Strg+Umschalt+T). Klassisch, Nachtschicht (dunkel, drei Spalten), Schiessstand (Trefferbild gross links), Vereinsheim (Rundenliste als Seitenleiste), VSG Sauerlach (Vereinsfarben mit Vereinsbanner). Wechsel sofort, wird gespeichert.",
-    "date":  "2026-12-14"
+    "version":  "1.97.0",
+    "zip":  "desktop/VsgDesktop-1.97.0.zip",
+    "notes":  "Ansicht - Gemeinsame Runden am Stand (nur Anzeige). Datenbank-Stand 197: vsg-admin muss nach dem Server-Update einmal Datei - Datenbank aktualisieren (ueber VSG-Server) ausfuehren.",
+    "date":  "2026-12-15"
 }
