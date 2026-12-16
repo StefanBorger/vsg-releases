@@ -1,8 +1,8 @@
 {
-  "version": "0.24.0",
-  "datei": "vsg-server-0.24.0-linux-x86_64",
-  "sha256": "61dc40cbc0ae0b00d89ee1d0873cc13e7d71130e77ea123fa105993e556f3acb",
+  "version": "0.24.1",
+  "datei": "vsg-server-0.24.1-linux-x86_64",
+  "sha256": "91d7e2aca07ec7fbc9bbc714a6576840531c8bcddb8a7a698fca1662d6646a22",
   "erkennung": "vsg-erkennung-0.14.0-linux-x86_64",
   "erkennung_sha256": "a48bcec94bd31d398afd3fcd45ed62c4c2f2730d851089db348e2ecae01481f0",
-  "neuerungen": "Server/Web-App 0.24.0: Stand reservieren in gemeinsamen Runden (Stand 1 bis Zahl der Plaetze, freie Staende anzeigen, doppelt gesperrt). Neue Spalte standrunde_schuetze.stand: vsg-admin muss danach einmal Datei - Datenbank aktualisieren (über VSG-Server) ausführen."
+  "neuerungen": "Server 0.24.1: Runden am Stand - gestartete Runden verschwinden aus der Liste, sobald ihr Ergebnis uebertragen ist. Keine Datenbankaenderung."
 }
