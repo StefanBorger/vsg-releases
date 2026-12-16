@@ -1,8 +1,8 @@
 {
-  "version": "0.21.0",
-  "datei": "vsg-server-0.21.0-linux-x86_64",
-  "sha256": "922e28d607a39497bdfa8b108293b251beef6856e811fbaec1b524b5464ad270",
+  "version": "0.22.0",
+  "datei": "vsg-server-0.22.0-linux-x86_64",
+  "sha256": "deda23d425ab0d513d793acb907b0f34aa7c2cb026ba17e70e768820ee8d288d",
   "erkennung": "vsg-erkennung-0.14.0-linux-x86_64",
   "erkennung_sha256": "a48bcec94bd31d398afd3fcd45ed62c4c2f2730d851089db348e2ecae01481f0",
-  "neuerungen": "Server 0.21.0: VSG Desktop 1.98 kann im neuen Reiter Gemeinsame Runden alle Runden sehen, für einen Verein einrichten, Schützen eintragen und ändern, schließen und löschen. Keine Datenbankänderung, Web-App unverändert."
+  "neuerungen": "Server 0.22.0: VSG Desktop 1.99 zeigt im Reiter Gemeinsame Runden nur die Runden beim gewählten Verein (GPS oder Vereinszuordnung). Keine Datenbankänderung, Web-App unverändert."
 }
