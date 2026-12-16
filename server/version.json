@@ -1,8 +1,8 @@
 {
-  "version": "0.23.0",
-  "datei": "vsg-server-0.23.0-linux-x86_64",
-  "sha256": "6150fc9fb99dbd104b566446c0f330066a525ecd1501398af368b705a8ac02bb",
+  "version": "0.24.0",
+  "datei": "vsg-server-0.24.0-linux-x86_64",
+  "sha256": "61dc40cbc0ae0b00d89ee1d0873cc13e7d71130e77ea123fa105993e556f3acb",
   "erkennung": "vsg-erkennung-0.14.0-linux-x86_64",
   "erkennung_sha256": "a48bcec94bd31d398afd3fcd45ed62c4c2f2730d851089db348e2ecae01481f0",
-  "neuerungen": "Server 0.23.0: Vereins-PC-Benutzer (Benutzerverwaltung: Nur Gemeinsame Runden) darf nur Gemeinsame Runden in VSG Desktop 2.0, dort alles, sonst nichts; steht in keiner Namensliste. Neue Spalte benutzer.nur_standrunden: vsg-admin muss danach einmal Datei - Datenbank aktualisieren (über VSG-Server) ausführen."
+  "neuerungen": "Server/Web-App 0.24.0: Stand reservieren in gemeinsamen Runden (Stand 1 bis Zahl der Plaetze, freie Staende anzeigen, doppelt gesperrt). Neue Spalte standrunde_schuetze.stand: vsg-admin muss danach einmal Datei - Datenbank aktualisieren (über VSG-Server) ausführen."
 }
