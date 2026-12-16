@@ -1,6 +1,6 @@
 {
-    "version":  "1.99.0",
-    "zip":  "desktop/VsgDesktop-1.99.0.zip",
-    "notes":  "Reiter Gemeinsame Runden: Verein waehlbar, vorbelegt VSG Sauerlach; die Liste zeigt nur Runden, die laut GPS beim Verein sind. Spalten nicht mehr abgeschnitten. Braucht VSG-Server 0.22.0, keine Datenbankaenderung.",
+    "version":  "2.0.0",
+    "zip":  "desktop/VsgDesktop-2.0.0.zip",
+    "notes":  "Vereins-PC: Anmeldung per Knopf fuer einen Benutzer mit Nur Gemeinsame Runden (Passwort verschluesselt auf dem PC hinterlegt, Datei - Einstellungen); dieser Benutzer sieht nur den Reiter Gemeinsame Runden und darf dort alles. Spalten werden nie abgeschnitten. Braucht VSG-Server 0.23.0. Datenbank-Stand 200: vsg-admin muss nach dem Server-Update einmal Datei - Datenbank aktualisieren (ueber VSG-Server) ausfuehren.",
     "date":  "2026-12-16"
 }
