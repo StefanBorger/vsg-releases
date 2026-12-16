@@ -1,6 +1,6 @@
 {
-    "version":  "2.1.0",
-    "zip":  "desktop/VsgDesktop-2.1.0.zip",
-    "notes":  "Stand reservieren im Reiter Gemeinsame Runden: beim Eintragen Stand waehlen (VSG Sauerlach Stand 1 bis 5), freie Staende werden angezeigt, belegte sind gesperrt, doppelt geht nicht. Braucht VSG-Server 0.24.0. Datenbank-Stand 210: vsg-admin muss nach dem Server-Update einmal Datei - Datenbank aktualisieren (ueber VSG-Server) ausfuehren.",
+    "version":  "2.1.1",
+    "zip":  "desktop/VsgDesktop-2.1.1.zip",
+    "notes":  "Ralph-Modus: neuer Standard - unter 160 Ringen Das war nix, 160 bis 179 Daumen hoch, ab 180 Daumen hoch mit Medaille. Gespeicherter alter Standard 170 wird einmalig 160, eigene Werte bleiben. Keine Datenbankaenderung.",
     "date":  "2026-12-16"
 }
