@@ -1,7 +1,7 @@
 {
-    "versionCode":  75,
-    "versionName":  "2.73",
-    "apk":  "handy/Scheibenauswertung-Handy-2.73.apk",
-    "notes":  "Stand reservieren in gemeinsamen Runden: beim Eintragen Stand 1 bis 5 waehlen, freie Staende werden angezeigt, ein Stand kann nicht doppelt vergeben werden.",
-    "date":  "2026-12-16"
+    "versionCode":  76,
+    "versionName":  "2.74",
+    "apk":  "handy/Scheibenauswertung-Handy-2.74.apk",
+    "notes":  "2.74: Uebertragene Runden werden 12 Stunden nach der bestaetigten Uebertragung vom Geraet geloescht (nur lokal, in der Datenbank bleibt alles). Nicht uebertragene Runden bleiben immer. Am PC geloeschte Runden lassen sich im Verlauf mit \u0027Vom Geraet loeschen\u0027 entfernen.",
+    "date":  "2026-12-17"
 }
