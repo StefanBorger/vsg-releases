@@ -1,7 +1,7 @@
 {
-    "versionCode":  78,
-    "versionName":  "2.76",
-    "apk":  "handy/Scheibenauswertung-Handy-2.76.apk",
-    "notes":  "2.76: Wappen der VSG Sauerlach im Hintergrund des Unterschriftsfelds. Enthaelt 2.75: Hinweis beim Beenden einer Runde ohne Standort (wird uebertragen, am PC erst nach Vereinszuordnung freigegeben)",
+    "versionCode":  79,
+    "versionName":  "2.77",
+    "apk":  "handy/Scheibenauswertung-Handy-2.77.apk",
+    "notes":  "2.77: Wappen der VSG Sauerlach im Unterschriftsfeld kraeftiger (ca. 60 %)",
     "date":  "2026-12-17"
 }

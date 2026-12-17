@@ -1,6 +1,6 @@
 {
-    "version":  "2.3.0",
-    "zip":  "desktop/VsgDesktop-2.3.0.zip",
-    "notes":  "2.3.0: Wappen der VSG Sauerlach hinter allen Unterschriften (Freigabe, Benutzer \u003e Unterschriften, Tooltips, Schiessbuch-Spalte und PDF). Enthaelt 2.2.0: Runden ohne Standort markiert, Freigabe erst nach Vereinszuordnung (braucht VSG-Server 0.25.0). Keine Datenbankaenderung. Qt 6.12.1",
+    "version":  "2.3.1",
+    "zip":  "desktop/VsgDesktop-2.3.1.zip",
+    "notes":  "2.3.1: Wappen der VSG Sauerlach hinter den Unterschriften kraeftiger (ca. 60 %, Schiessbuch-Spalte und PDF ca. 70 %). Keine Datenbankaenderung. Qt 6.12.1",
     "date":  "2026-12-17"
 }
