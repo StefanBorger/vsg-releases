@@ -1,8 +1,8 @@
 {
-  "version": "0.24.2",
-  "datei": "vsg-server-0.24.2-linux-x86_64",
-  "sha256": "0fd61b647edb49ee3f06d70fb225a1bb40c40b46bc7f5eafd8891042afaf7a87",
+  "version": "0.25.0",
+  "datei": "vsg-server-0.25.0-linux-x86_64",
+  "sha256": "8f014295fa566af1c19fd9e8fe2c237577dcac150d9514a310df0c88fa2beca5",
   "erkennung": "vsg-erkennung-0.14.0-linux-x86_64",
   "erkennung_sha256": "a48bcec94bd31d398afd3fcd45ed62c4c2f2730d851089db348e2ecae01481f0",
-  "neuerungen": "Server/Web-App 0.24.2: Die iPhone-Web-App loescht uebertragene Runden 12 Stunden nach der bestaetigten Uebertragung vom Geraet (nur lokal); am PC geloeschte Runden koennen erneut uebertragen oder nur vom Geraet geloescht werden. Keine Datenbankaenderung, Erkennung unveraendert."
+  "neuerungen": "Server/Web-App 0.25.0: Runden ohne Standort koennen erst freigegeben werden, wenn ein Admin am PC den Verein zugeordnet hat; die Web-App weist beim Uebertragen einer Runde ohne Standort darauf hin. Keine Datenbankaenderung, Erkennung unveraendert."
 }
