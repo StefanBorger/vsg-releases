@@ -1,8 +1,8 @@
 {
-  "version": "0.24.1",
-  "datei": "vsg-server-0.24.1-linux-x86_64",
-  "sha256": "91d7e2aca07ec7fbc9bbc714a6576840531c8bcddb8a7a698fca1662d6646a22",
+  "version": "0.24.2",
+  "datei": "vsg-server-0.24.2-linux-x86_64",
+  "sha256": "0fd61b647edb49ee3f06d70fb225a1bb40c40b46bc7f5eafd8891042afaf7a87",
   "erkennung": "vsg-erkennung-0.14.0-linux-x86_64",
   "erkennung_sha256": "a48bcec94bd31d398afd3fcd45ed62c4c2f2730d851089db348e2ecae01481f0",
-  "neuerungen": "Server 0.24.1: Runden am Stand - gestartete Runden verschwinden aus der Liste, sobald ihr Ergebnis uebertragen ist. Keine Datenbankaenderung."
+  "neuerungen": "Server/Web-App 0.24.2: Die iPhone-Web-App loescht uebertragene Runden 12 Stunden nach der bestaetigten Uebertragung vom Geraet (nur lokal); am PC geloeschte Runden koennen erneut uebertragen oder nur vom Geraet geloescht werden. Keine Datenbankaenderung, Erkennung unveraendert."
 }
