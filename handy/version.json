@@ -1,7 +1,7 @@
 {
-    "versionCode":  76,
-    "versionName":  "2.74",
-    "apk":  "handy/Scheibenauswertung-Handy-2.74.apk",
-    "notes":  "2.74: Uebertragene Runden werden 12 Stunden nach der bestaetigten Uebertragung vom Geraet geloescht (nur lokal, in der Datenbank bleibt alles). Nicht uebertragene Runden bleiben immer. Am PC geloeschte Runden lassen sich im Verlauf mit \u0027Vom Geraet loeschen\u0027 entfernen.",
+    "versionCode":  78,
+    "versionName":  "2.76",
+    "apk":  "handy/Scheibenauswertung-Handy-2.76.apk",
+    "notes":  "2.76: Wappen der VSG Sauerlach im Hintergrund des Unterschriftsfelds. Enthaelt 2.75: Hinweis beim Beenden einer Runde ohne Standort (wird uebertragen, am PC erst nach Vereinszuordnung freigegeben)",
     "date":  "2026-12-17"
 }
