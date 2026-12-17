@@ -1,6 +1,6 @@
 {
-    "version":  "2.1.1",
-    "zip":  "desktop/VsgDesktop-2.1.1.zip",
-    "notes":  "Ralph-Modus: neuer Standard - unter 160 Ringen Das war nix, 160 bis 179 Daumen hoch, ab 180 Daumen hoch mit Medaille. Gespeicherter alter Standard 170 wird einmalig 160, eigene Werte bleiben. Keine Datenbankaenderung.",
-    "date":  "2026-12-16"
+    "version":  "2.1.2",
+    "zip":  "desktop/VsgDesktop-2.1.2.zip",
+    "notes":  "2.1.2: Schiessbuch und Schuetzen und Waffen (WBK) starten immer mit dem angemeldeten Benutzer (keine Fehlermeldungen mehr wegen fehlender Rechte). Spaltenbreiten in allen Tabellen selbst einstellbar und gespeichert (Spaltengrenze ziehen, Rechtsklick auf den Kopf setzt zurueck). Qt 6.12.1, keine Datenbankaenderung.",
+    "date":  "2026-12-17"
 }
