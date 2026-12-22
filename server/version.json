@@ -1,8 +1,8 @@
 {
-  "version": "0.27.0",
-  "datei": "vsg-server-0.27.0-linux-x86_64",
-  "sha256": "f9afb41463184b0c65b0acba6a58dfe056c5d0254f940bbec28e0673e973d27d",
+  "version": "0.28.0",
+  "datei": "vsg-server-0.28.0-linux-x86_64",
+  "sha256": "bef235e0dc185ff329aafec204758763f92f905ab3d94c8c0466c6325dc9cb9d",
   "erkennung": "vsg-erkennung-0.26.0-linux-x86_64",
   "erkennung_sha256": "2d2ff65ef89876f62ea8532935136094e1ece01572fca676d55bab2dcce5cd3b",
-  "neuerungen": "Server/Web-App 0.27.0: Kalender mit Terminbuchung. Admins tragen in VSG Desktop 2.5 Termine und Serien ein; alle sehen sie in der Web-App (Knopf Termine) und buchen sich in eine Stunde ein, wenn die Buchung freigegeben ist (5 Plaetze je Stunde, fruehestens 1 Monat und 1 Woche vorher). Neue Tabellen: vsg-admin muss danach einmal \"Datenbank aktualisieren (ueber VSG-Server)\" mit VSG Desktop 2.5 ausfuehren."
+  "neuerungen": "Server/Web-App 0.28.0: Kalender mit ganztaegigen Terminen; Schiessplan 2026 (Juli 2026 bis Januar 2027) wird beim Datenbank-Update eingetragen, Langwaffen-Termine beim Verein in Grosshelfendorf; Web-App: Termin in den eigenen Kalender uebernehmen (iPhone .ics, Android Google Kalender oder .ics). Danach muss vsg-admin einmal \"Datenbank aktualisieren (ueber VSG-Server)\" mit VSG Desktop 2.6 ausfuehren."
 }
