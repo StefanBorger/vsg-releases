@@ -1,6 +1,6 @@
 {
-    "version":  "2.5.1",
-    "zip":  "desktop/VsgDesktop-2.5.1.zip",
-    "notes":  "Kalender: Spalten der Zeitfenster-Tabelle lassen sich in der Breite ziehen, die Breiten werden gespeichert.",
+    "version":  "2.6.0",
+    "zip":  "desktop/VsgDesktop-2.6.0.zip",
+    "notes":  "Kalender: große Monatsansicht mit den Terminen in den Tagen, Wochenansicht, heute markiert, Liste der nächsten Termine rechts; ganztägige Termine; Schießplan 2026 wird beim Datenbank-Update eingetragen (Langwaffen beim Verein Großhelfendorf); 📅 In meinen Kalender (.ics). Braucht VSG-Server 0.28.0 und danach Datei → Datenbank aktualisieren (über VSG-Server).",
     "date":  "2026-12-22"
 }

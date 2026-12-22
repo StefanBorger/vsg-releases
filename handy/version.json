@@ -1,7 +1,7 @@
 {
-    "versionCode":  81,
-    "versionName":  "2.79",
-    "apk":  "handy/Scheibenauswertung-Handy-2.79.apk",
-    "notes":  "App 2.79: Termine - Kalender ansehen und sich in eine Stunde einbuchen (5 Plaetze je Stunde, fruehestens 1 Monat und 1 Woche vorher; ueber den VSG-Server, ab Server 0.27.0).",
+    "versionCode":  82,
+    "versionName":  "2.80",
+    "apk":  "handy/Scheibenauswertung-Handy-2.80.apk",
+    "notes":  "📅 Termine: ganztägige Termine (Schießplan) und 📅 In meinen Kalender (übernimmt den Termin oder die gebuchte Stunde in die Kalender-App).",
     "date":  "2026-12-22"
 }
