@@ -1,6 +1,6 @@
 {
-    "version":  "2.5.0",
-    "zip":  "desktop/VsgDesktop-2.5.0.zip",
-    "notes":  "Desktop 2.5.0: Kalender mit Terminbuchung - neuer Reiter Kalender (Admins tragen Termine und Serien ein, Buchung je Termin freigebbar, 5 Plaetze je Stunde, Einbuchen fruehestens 1 Monat und 1 Woche vorher). Die Serie VSG Langwaffen wird beim Datenbank-Update angelegt. Braucht VSG-Server 0.27.0 und danach Datei - Datenbank aktualisieren (ueber VSG-Server).",
+    "version":  "2.5.1",
+    "zip":  "desktop/VsgDesktop-2.5.1.zip",
+    "notes":  "Kalender: Spalten der Zeitfenster-Tabelle lassen sich in der Breite ziehen, die Breiten werden gespeichert.",
     "date":  "2026-12-22"
 }
