@@ -1,8 +1,8 @@
 {
-  "version": "0.26.0",
-  "datei": "vsg-server-0.26.0-linux-x86_64",
-  "sha256": "fc59a34b8e043dfe56038d979f354597fde91f022251cf2dd9354efd6b969760",
+  "version": "0.27.0",
+  "datei": "vsg-server-0.27.0-linux-x86_64",
+  "sha256": "f9afb41463184b0c65b0acba6a58dfe056c5d0254f940bbec28e0673e973d27d",
   "erkennung": "vsg-erkennung-0.26.0-linux-x86_64",
   "erkennung_sha256": "2d2ff65ef89876f62ea8532935136094e1ece01572fca676d55bab2dcce5cd3b",
-  "neuerungen": "Server/Web-App 0.26.0: Ist die gefundene Scheibe unplausibel, schlaegt die Erkennung keine Treffer vor, sondern meldet \"Bitte von Hand kalibrieren\"; die Web-App markiert den Schuetzen mit \"von Hand kalibrieren\" und sucht nach dem Kalibrieren von Hand die Treffer von dieser Lage aus. Keine Datenbankaenderung."
+  "neuerungen": "Server/Web-App 0.27.0: Kalender mit Terminbuchung. Admins tragen in VSG Desktop 2.5 Termine und Serien ein; alle sehen sie in der Web-App (Knopf Termine) und buchen sich in eine Stunde ein, wenn die Buchung freigegeben ist (5 Plaetze je Stunde, fruehestens 1 Monat und 1 Woche vorher). Neue Tabellen: vsg-admin muss danach einmal \"Datenbank aktualisieren (ueber VSG-Server)\" mit VSG Desktop 2.5 ausfuehren."
 }
