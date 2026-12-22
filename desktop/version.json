@@ -1,6 +1,6 @@
 {
-    "version":  "2.3.1",
-    "zip":  "desktop/VsgDesktop-2.3.1.zip",
-    "notes":  "2.3.1: Wappen der VSG Sauerlach hinter den Unterschriften kraeftiger (ca. 60 %, Schiessbuch-Spalte und PDF ca. 70 %). Keine Datenbankaenderung. Qt 6.12.1",
-    "date":  "2026-12-17"
+    "version":  "2.4.0",
+    "zip":  "desktop/VsgDesktop-2.4.0.zip",
+    "notes":  "Desktop 2.4.0: Pruefung Bitte von Hand kalibrieren - Neu erkennen meldet eine unplausible Scheibe und laesst die Treffer unveraendert; nach dem Kalibrieren erneut Neu erkennen. Gleiche Schwellen wie App, Handy und VSG-Server. Keine Datenbankaenderung.",
+    "date":  "2026-12-22"
 }
