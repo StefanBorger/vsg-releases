@@ -1,7 +1,7 @@
 {
-    "versionCode":  82,
-    "versionName":  "2.80",
-    "apk":  "handy/Scheibenauswertung-Handy-2.80.apk",
-    "notes":  "📅 Termine: ganztägige Termine (Schießplan) und 📅 In meinen Kalender (übernimmt den Termin oder die gebuchte Stunde in die Kalender-App).",
-    "date":  "2026-12-22"
+    "versionCode":  83,
+    "versionName":  "2.81",
+    "apk":  "handy/Scheibenauswertung-Handy-2.81.apk",
+    "notes":  "2.81: Bei VSG Langwaffen mit Buchung Schießen ohne Foto eintragen (✍, Ringe je Schuss oder ohne Wertung); Einträge landen in der eigenen Termin-Runde. Braucht VSG-Server 0.29.0.",
+    "date":  "2026-12-28"
 }
