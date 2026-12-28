@@ -1,8 +1,8 @@
 {
-  "version": "0.28.0",
-  "datei": "vsg-server-0.28.0-linux-x86_64",
-  "sha256": "bef235e0dc185ff329aafec204758763f92f905ab3d94c8c0466c6325dc9cb9d",
+  "version": "0.29.0",
+  "datei": "vsg-server-0.29.0-linux-x86_64",
+  "sha256": "cf8a33677428b7d2fe0c776d0153fb2fc9abae567e310b908eefddc5c75087c0",
   "erkennung": "vsg-erkennung-0.26.0-linux-x86_64",
   "erkennung_sha256": "2d2ff65ef89876f62ea8532935136094e1ece01572fca676d55bab2dcce5cd3b",
-  "neuerungen": "Server/Web-App 0.28.0: Kalender mit ganztaegigen Terminen; Schiessplan 2026 (Juli 2026 bis Januar 2027) wird beim Datenbank-Update eingetragen, Langwaffen-Termine beim Verein in Grosshelfendorf; Web-App: Termin in den eigenen Kalender uebernehmen (iPhone .ics, Android Google Kalender oder .ics). Danach muss vsg-admin einmal \"Datenbank aktualisieren (ueber VSG-Server)\" mit VSG Desktop 2.6 ausfuehren."
+  "neuerungen": "Server/Web-App 0.29.0: VSG Langwaffen - fuer jede Buchung legt der Server zu Beginn der gebuchten Stunde eine eigene Runde (Schuetze = Aufsicht, Eintrag \"ohne Wertung\") an; Schiessen waehrend des Termins landen in dieser Runde, der Platzhalter verschwindet; Web-App: \"Ohne Foto eintragen\" fuer Gebuchte (Ringe je Schuss oder ohne Wertung); Admins koennen in VSG Desktop nachtragen; Freigabe dieser Runden nur durch Admins. Danach muss vsg-admin einmal \"Datenbank aktualisieren (ueber VSG-Server)\" mit VSG Desktop 2.7.1 ausfuehren."
 }
