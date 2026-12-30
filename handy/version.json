@@ -1,7 +1,7 @@
 {
-    "versionCode":  83,
-    "versionName":  "2.81",
-    "apk":  "handy/Scheibenauswertung-Handy-2.81.apk",
-    "notes":  "2.81: Bei VSG Langwaffen mit Buchung Schießen ohne Foto eintragen (✍, Ringe je Schuss oder ohne Wertung); Einträge landen in der eigenen Termin-Runde. Braucht VSG-Server 0.29.0.",
-    "date":  "2026-12-28"
+    "versionCode":  84,
+    "versionName":  "2.82",
+    "apk":  "handy/Scheibenauswertung-Handy-2.82.apk",
+    "notes":  "App/Handy 2.82: Disziplin-Beschreibungen (i neben der Disziplin, Einstellungen -\u003e Disziplin-Beschreibungen), Kaliberliste 68 statt 19. Keine Datenbankaenderung.",
+    "date":  "2026-12-30"
 }
