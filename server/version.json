@@ -1,8 +1,8 @@
 {
-  "version": "0.29.0",
-  "datei": "vsg-server-0.29.0-linux-x86_64",
-  "sha256": "cf8a33677428b7d2fe0c776d0153fb2fc9abae567e310b908eefddc5c75087c0",
+  "version": "0.30.0",
+  "datei": "vsg-server-0.30.0-linux-x86_64",
+  "sha256": "531548396349e555cc801e9ca316e4cdd887acffe14cd7add21a633e4edc1221",
   "erkennung": "vsg-erkennung-0.26.0-linux-x86_64",
   "erkennung_sha256": "2d2ff65ef89876f62ea8532935136094e1ece01572fca676d55bab2dcce5cd3b",
-  "neuerungen": "Server/Web-App 0.29.0: VSG Langwaffen - fuer jede Buchung legt der Server zu Beginn der gebuchten Stunde eine eigene Runde (Schuetze = Aufsicht, Eintrag \"ohne Wertung\") an; Schiessen waehrend des Termins landen in dieser Runde, der Platzhalter verschwindet; Web-App: \"Ohne Foto eintragen\" fuer Gebuchte (Ringe je Schuss oder ohne Wertung); Admins koennen in VSG Desktop nachtragen; Freigabe dieser Runden nur durch Admins. Danach muss vsg-admin einmal \"Datenbank aktualisieren (ueber VSG-Server)\" mit VSG Desktop 2.7.1 ausfuehren."
+  "neuerungen": "Server/Web-App 0.30.0: Disziplin-Beschreibungen aus den Regelwerken (Scheibe, Schuss, Anschlag, Entfernung, Waffen, Kaliber, Zeit; Fehlendes gekennzeichnet) mit i neben der Disziplin und Suche unter Einstellungen; der Server holt neuere Fassungen taeglich aus vsg-releases disziplinen/. Kaliberliste von 19 auf 68 gaengige Kaliber erweitert. Keine Datenbankaenderung, kein \"Datenbank aktualisieren\" noetig."
 }
