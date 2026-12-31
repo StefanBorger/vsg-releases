@@ -2,6 +2,6 @@
     "versionCode":  86,
     "versionName":  "2.84",
     "apk":  "app/Scheibenauswertung-2.84.apk",
-    "notes":  "Tablet-App/VSG Handy 2.84: Admins aendern oder loeschen fremde Buchungen unter Termine (Name unter der Stunde antippen), auch bei Terminserien. Braucht VSG-Server 0.32.0.",
+    "notes":  "App/Handy 2.84: Admins ändern oder löschen im Kalender die Buchung eines anderen (✎ Name unter der Stunde). Enthält die Kaliber-Auswahl (2.83).",
     "date":  "2026-12-31"
 }

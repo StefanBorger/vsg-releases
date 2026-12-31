@@ -1,6 +1,6 @@
 {
     "version":  "2.10.0",
     "zip":  "desktop/VsgDesktop-2.10.0.zip",
-    "notes":  "VSG Desktop 2.10.0: Admins aendern oder loeschen fremde Buchungen im Kalender (Buchung aendern ... / Buchung loeschen ...), auch bei Terminserien wie VSG Langwaffen; schon angelegte Termin-Runden ziehen mit. Enthaelt die Kaliber-Auswahl aus 2.9.0. Keine Datenbankaenderung; braucht VSG-Server 0.32.0.",
+    "notes":  "VSG Desktop 2.10.0: Kalender – Admins ändern (Buchung ändern …) oder löschen (Buchung löschen …) Buchungen anderer; Runden aus Buchungen ziehen mit. Enthält die Kaliber-Auswahl aus 2.9.0 (Bearbeiten → Kaliber-Auswahl). Danach einmal als vsg-admin Datei → Datenbank aktualisieren (über VSG-Server) (Tabelle kaliber_anzeige, Schema 290). Qt 6.12.1.",
     "date":  "2026-12-31"
 }
