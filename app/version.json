@@ -1,7 +1,7 @@
 {
-    "versionCode":  84,
-    "versionName":  "2.82",
-    "apk":  "app/Scheibenauswertung-2.82.apk",
-    "notes":  "App/Handy 2.82: Disziplin-Beschreibungen (i neben der Disziplin, Einstellungen -\u003e Disziplin-Beschreibungen), Kaliberliste 68 statt 19. Keine Datenbankaenderung.",
-    "date":  "2026-12-30"
+    "versionCode":  86,
+    "versionName":  "2.84",
+    "apk":  "app/Scheibenauswertung-2.84.apk",
+    "notes":  "Tablet-App/VSG Handy 2.84: Admins aendern oder loeschen fremde Buchungen unter Termine (Name unter der Stunde antippen), auch bei Terminserien. Braucht VSG-Server 0.32.0.",
+    "date":  "2026-12-31"
 }

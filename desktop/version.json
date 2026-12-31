@@ -1,6 +1,6 @@
 {
-    "version":  "2.8.0",
-    "zip":  "desktop/VsgDesktop-2.8.0.zip",
-    "notes":  "VSG Desktop 2.8.0: Disziplin-Beschreibungen aus den Regelwerken (Bearbeiten -\u003e Disziplin-Beschreibungen, i neben der Disziplin), durchsuchbar und filterbar; Kaliberliste 68 statt 19. Keine Datenbankaenderung.",
-    "date":  "2026-12-30"
+    "version":  "2.10.0",
+    "zip":  "desktop/VsgDesktop-2.10.0.zip",
+    "notes":  "VSG Desktop 2.10.0: Admins aendern oder loeschen fremde Buchungen im Kalender (Buchung aendern ... / Buchung loeschen ...), auch bei Terminserien wie VSG Langwaffen; schon angelegte Termin-Runden ziehen mit. Enthaelt die Kaliber-Auswahl aus 2.9.0. Keine Datenbankaenderung; braucht VSG-Server 0.32.0.",
+    "date":  "2026-12-31"
 }
