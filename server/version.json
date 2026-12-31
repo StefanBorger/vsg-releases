@@ -1,8 +1,8 @@
 {
-  "version": "0.31.0",
-  "datei": "vsg-server-0.31.0-linux-x86_64",
-  "sha256": "0c93fb338f93e83b95560fa2843cc179cacf31ef307f4667710e42f105ceacca",
+  "version": "0.32.0",
+  "datei": "vsg-server-0.32.0-linux-x86_64",
+  "sha256": "37e470d2f447f0bd52b89c6defa2baa2fc7f26c6a0c08e7de9e3f4fd4555ceed",
   "erkennung": "vsg-erkennung-0.26.0-linux-x86_64",
   "erkennung_sha256": "2d2ff65ef89876f62ea8532935136094e1ece01572fca676d55bab2dcce5cd3b",
-  "neuerungen": "Server/Web-App 0.31.0: Kaliber-Auswahl - in VSG Desktop 2.9.0 (Bearbeiten -> Kaliber-Auswahl) haken Admins an, welche Kaliber Tablet, Handy und Web-App anbieten (schon eingetragene bleiben sichtbar). Danach muss vsg-admin einmal \"Datenbank aktualisieren (ueber VSG-Server)\" mit VSG Desktop 2.9.0 ausfuehren (neue Tabelle kaliber_anzeige)."
+  "neuerungen": "Server/Web-App 0.32.0: Kalender - Admins aendern (umbuchen) oder loeschen die Buchung eines anderen in einer Terminserie (Web-App: Namen-Knopf \"✎ Name\" unter jeder Stunde). Runden aus Buchungen ziehen mit: beim Umbuchen wandert der Beginn mit, beim Loeschen wird eine Runde ohne Schiessen mit entfernt. Keine neue Datenbankaenderung (die Kaliber-Auswahl aus 0.31.0 braucht weiterhin einmal \"Datenbank aktualisieren (ueber VSG-Server)\" mit VSG Desktop 2.10.0)."
 }
